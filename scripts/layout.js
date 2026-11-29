@@ -16,6 +16,9 @@ const path = require('path');
 const crypto = require('crypto');
 
 const SITE_NAME = 'The Name Generators';
+// The company that runs the site (UK law; Rich, 29 Nov 2026). The footer's © line names it and links to the
+// privacy page's "Who we are" section, which carries the company number and registered office.
+const COMPANY_NAME = 'Boldly Glow Media Limited';
 
 function escapeHtml(text) {
   if (text == null) return '';
@@ -285,7 +288,7 @@ function siteFooter(prefix) {
   return `<footer class="site-footer">
       <div class="wrap">
         <p class="signoff">${LOGO}<span>Made by Rich. Happy naming!</span></p>
-        <p>&copy; <span id="current-year">${new Date().getFullYear()}</span> ${SITE_NAME} · <a href="${prefix}about.html">About</a> · <a href="${prefix}all-generators.html">All generators</a> · <a href="${prefix}spin-the-wheel.html">Spin the Wheel</a> · <a href="${prefix}name-tools.html">Name tools</a> · <a href="${prefix}sitemap.html">Site map</a> · <a href="${prefix}privacy.html">Privacy</a></p>
+        <p>&copy; <span id="current-year">${new Date().getFullYear()}</span> ${COMPANY_NAME} · <a href="${prefix}privacy.html#who-we-are">Company details</a> · <a href="${prefix}about.html">About</a> · <a href="${prefix}all-generators.html">All generators</a> · <a href="${prefix}spin-the-wheel.html">Spin the Wheel</a> · <a href="${prefix}name-tools.html">Name tools</a> · <a href="${prefix}sitemap.html">Site map</a> · <a href="${prefix}privacy.html">Privacy</a></p>
       </div>
     </footer>`;
 }
