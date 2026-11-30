@@ -77,9 +77,12 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 ### 30 Nov: weekly run
 - **New:** tauren (Warcraft and Pop Culture hubs, `bull` drawing): gender, Class (druid, shaman, warrior, hunter, Sunwalker paladin) and format (full, first, surname, funny). Canon ban list from ~35k warcraft.wiki.gg titles (that wiki's API is reachable; wowpedia.fandom is blocked), plus sibling-page words (orc, minotaur…). Linked from the Troll and Minotaur articles. Note: an "any" option needs its own `cases` entry in a switch; a `{filter}` path like `surnames.{calling}` with calling = any hides the option on the page.
 - **Names added** (updated 30 Nov): cafe +66 (puns, French, Italian, one-word), business +73 (across all ten themes), dragon +54 epithet titles (with Lady/Queen forms).
-- **Ideas** for Rich: `tng-ideas-2026-11-30` on Site Jobs.
+- **Ideas** for Rich: `tng-ideas-2026-11-30` on Site Jobs, approved the same day (see Backlog).
+- **Drawings:** Rich said yes to new art for the quick-win pages. Seven SVGs drawn and sent as a sheet for approval (`tng-art-quickwins`), not live yet: cocktail-glass (drink), sailing-boat (boat), motorcycle-helmet (motorcycle_club), clown-face (clown), luchador-mask (wrestling), newspaper (newspaper), scimitar (redguard). The SVG source is copied in `docs/redesign/pending-motifs.json`; once approved, add them to MOTIFS and map them in illustrations.json.
+- **Email:** Brevo still rewrites links; recommendation on `tng-brevo-click-tracking` (Zoho Mail Lite as Gmail's "Send mail as" SMTP; Google Workspace as the alternative). Rich chooses and signs up.
 
 ### Backlog (approved by Rich; build one a week)
+- **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** Valentine's Team Name Generator (events hub; must be live by early January), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
 - **Franchise and character pages:** WoW Dwarf, WoW Tauren, funny WoW names by class, FF14 Viera, Transformers-style, funny Marvel Rivals, Sims names. Write these "in the style of", with original names only.
 - **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
 - **Game extras:** Minecraft (skin, boss, build, potion, YouTube channel, modpack, map) and Elden Ring weapon and boss names.

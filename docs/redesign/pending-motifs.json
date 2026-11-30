@@ -1,0 +1,37 @@
+{
+  "cocktail-glass": {
+    "name": "Cocktail glass",
+    "for": "Drink",
+    "svg": "<path d=\"M8 10 H40 L24 27 Z\" fill=\"#fffcf4\"/><path d=\"M12.5 14.5 H35.5 L24 26.5 Z\" fill=\"#efc84a\" stroke-width=\"1.2\"/><path d=\"M24 27 V40\"/><path d=\"M15 43 C18 40.5 30 40.5 33 43 Z\" fill=\"#fffcf4\"/><path d=\"M34 4 L21 19\" stroke-width=\"1.4\"/><circle cx=\"23\" cy=\"17\" r=\"2.6\" fill=\"#fffcf4\" stroke-width=\"1.4\"/>"
+  },
+  "sailing-boat": {
+    "name": "Sailing boat",
+    "for": "Boat",
+    "svg": "<path d=\"M24 5 V34\"/><path d=\"M24 5 l6 2.5 l-6 2.5\" fill=\"#efc84a\" stroke-width=\"1.4\"/><path d=\"M22.5 11 C18 18 14 25 10 31 H22.5 Z\" fill=\"#fffcf4\"/><path d=\"M25.5 13 L37 31 H25.5 Z\" fill=\"#efc84a\"/><path d=\"M6 34 H42 L37 41 H11 Z\" fill=\"#fffcf4\"/><path d=\"M14 37.5 h2 M20 37.5 h2 M26 37.5 h2 M32 37.5 h2\" stroke-width=\"1.2\"/><path d=\"M4 45 c3 -2 5 -2 8 0 s5 2 8 0 s5 -2 8 0 s5 2 8 0 s5 -2 8 0\" stroke-width=\"1.4\"/>"
+  },
+  "motorcycle-helmet": {
+    "name": "Motorcycle helmet",
+    "for": "Motorcycle Club",
+    "svg": "<path d=\"M7 30 C7 16 16 7 27 7 C37 7 42 15 42 25 V33 C42 36.5 40 38 37 38 H13 C9 38 7 35 7 30 Z\" fill=\"#fffcf4\"/><path d=\"M25 17 H40.5 C41.4 19.5 41.6 23 41.2 26 H27 C24 26 22.5 24 22.5 21.5 C22.5 19 23.5 17 25 17 Z\" fill=\"#efc84a\"/><path d=\"M10 25 C12 16 19 10.5 28 10\" stroke-width=\"1.3\"/><path d=\"M7.5 33 H42\" stroke-width=\"1.3\"/><path d=\"M31 29.5 h7\" stroke-width=\"1.3\"/>"
+  },
+  "clown-face": {
+    "name": "Clown face",
+    "for": "Clown",
+    "svg": "<path d=\"M11.5 22 C5 18 4 26 8 28 C3 30 6 37 11 34\" fill=\"#efc84a\"/><path d=\"M36.5 22 C43 18 44 26 40 28 C45 30 42 37 37 34\" fill=\"#efc84a\"/><circle cx=\"24\" cy=\"27\" r=\"13\" fill=\"#fffcf4\"/><path d=\"M17 15.5 L24 4 L31 15.5 C27 14 21 14 17 15.5 Z\" fill=\"#efc84a\"/><circle cx=\"24\" cy=\"4\" r=\"2\" fill=\"#fffcf4\" stroke-width=\"1.4\"/><path d=\"M16.5 21 c1.5 -2 3.5 -2 5 0 M26.5 21 c1.5 -2 3.5 -2 5 0\" stroke-width=\"1.2\"/><circle cx=\"19\" cy=\"24\" r=\"1.4\" fill=\"#1e1c18\" stroke=\"none\"/><circle cx=\"29\" cy=\"24\" r=\"1.4\" fill=\"#1e1c18\" stroke=\"none\"/><circle cx=\"24\" cy=\"29\" r=\"3.2\" fill=\"#efc84a\"/><path d=\"M16.5 32.5 C19.5 38.5 28.5 38.5 31.5 32.5\"/>"
+  },
+  "luchador-mask": {
+    "name": "Wrestling mask",
+    "for": "Wrestling",
+    "svg": "<path d=\"M24 5 C34 5 40 13 40 24 C40 35 33 43 24 43 C15 43 8 35 8 24 C8 13 14 5 24 5 Z\" fill=\"#fffcf4\"/><path d=\"M24 6 L20.5 13 L24 17.5 L27.5 13 Z\" fill=\"#efc84a\" stroke-width=\"1.4\"/><path d=\"M11 24 C12 17 19.5 16 24 21 C28.5 16 36 17 37 24 C33 28.5 28 27.5 24 24.5 C20 27.5 15 28.5 11 24 Z\" fill=\"#efc84a\" stroke-width=\"1.4\"/><path d=\"M14.5 22.5 C16.5 19.5 20 19.5 22 22.5 C20 25 16.5 25 14.5 22.5 Z\" fill=\"#fffcf4\" stroke-width=\"1.3\"/><path d=\"M26 22.5 C28 19.5 31.5 19.5 33.5 22.5 C31.5 25 28 25 26 22.5 Z\" fill=\"#fffcf4\" stroke-width=\"1.3\"/><circle cx=\"18.3\" cy=\"22.5\" r=\"1.2\" fill=\"#1e1c18\" stroke=\"none\"/><circle cx=\"29.7\" cy=\"22.5\" r=\"1.2\" fill=\"#1e1c18\" stroke=\"none\"/><path d=\"M18.5 34 C21 36.5 27 36.5 29.5 34 C27.5 39 20.5 39 18.5 34 Z\" fill=\"#fffcf4\" stroke-width=\"1.4\"/><path d=\"M24 30 v2\" stroke-width=\"1.2\"/>"
+  },
+  "newspaper": {
+    "name": "Newspaper",
+    "for": "Newspaper",
+    "svg": "<path d=\"M37 13 H42 V40 C42 42 40.5 43 39 43\" fill=\"#fffcf4\"/><path d=\"M7 8 H37 V40 C37 42 38 43 39 43 H10 C8 43 7 42 7 40 Z\" fill=\"#fffcf4\"/><path d=\"M11 13.5 H33\" stroke-width=\"3\"/><path d=\"M11 18.5 H33\" stroke-width=\"1.2\"/><rect x=\"11\" y=\"22\" width=\"10\" height=\"9\" fill=\"#efc84a\" stroke-width=\"1.3\"/><path d=\"M24 23 H33 M24 26.5 H33 M24 30 H31 M11 35 H33 M11 38.5 H27\" stroke-width=\"1.1\"/>"
+  },
+  "scimitar": {
+    "name": "Scimitar",
+    "for": "Redguard",
+    "svg": "<path d=\"M16 33 C28 30 38 21 42 5 C45 19 37 31 19 37.5 Z\" fill=\"#fffcf4\"/><path d=\"M11 30 L21 40\" stroke-width=\"2.6\"/><path d=\"M15 36 L8 43\" stroke-width=\"3.4\"/><circle cx=\"6.6\" cy=\"44.4\" r=\"2.2\" fill=\"#efc84a\" stroke-width=\"1.4\"/>"
+  }
+}
