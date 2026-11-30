@@ -2094,11 +2094,11 @@
     "slug": "warcraft",
     "icon": "🪓",
     "navLabel": "Warcraft Names",
-    "heading": "World of Warcraft Name Generators: Orc, Night Elf, Blood Elf and Troll",
+    "heading": "World of Warcraft Name Generators: Orc, Night Elf, Blood Elf, Troll and Tauren",
     "seoTitle": "World of Warcraft Name Generators by Race",
     "description": "Names for the races of Azeroth, for World of Warcraft characters and roleplay.",
-    "seoDescription": "World of Warcraft name generators by race: orc, night elf, blood elf and troll names, each following the naming style of the race's best-known characters.",
-    "intro": "<p>Each race in World of Warcraft has its own sound. <a href=\"../posts/wow-orc-name-generator.html\">Orcs</a> have harsh, short names like Thrall and Grom; <a href=\"../posts/night-elf-name-generator.html\">night elves</a> pair a flowing first name with a surname like Whisperwind; blood elves are elegant and golden; trolls snap out names like Vol'jin. These generators follow each race's patterns, with examples from the games.</p><p>WoW names must be one word with no apostrophes and unique on your realm, so each page explains how to turn a full name into one that fits, and keep the rest for roleplay.</p>",
+    "seoDescription": "World of Warcraft name generators by race: orc, night elf, blood elf, troll and tauren names, each following the naming style of the race's best-known characters.",
+    "intro": "<p>Each race in World of Warcraft has its own sound. <a href=\"../posts/wow-orc-name-generator.html\">Orcs</a> have harsh, short names like Thrall and Grom; <a href=\"../posts/night-elf-name-generator.html\">night elves</a> pair a flowing first name with a surname like Whisperwind; blood elves are elegant and golden; trolls snap out names like Vol'jin; and <a href=\"../posts/tauren-name-generator.html\">tauren</a> join a soft first name to a surname from the land, like Bloodhoof. These generators follow each race's patterns, with examples from the games.</p><p>WoW names must be one word with no apostrophes and unique on your realm, so each page explains how to turn a full name into one that fits, and keep the rest for roleplay.</p>",
     "featured": [
       {
         "key": "wow_orc",
@@ -2115,13 +2115,18 @@
       {
         "key": "wow_troll",
         "note": "names in the style of Vol'jin and Zul'jin, with a tribe."
+      },
+      {
+        "key": "tauren",
+        "note": "earthy names with surnames for each class."
       }
     ],
     "generators": [
       "wow_orc",
       "night_elf",
       "blood_elf",
-      "wow_troll"
+      "wow_troll",
+      "tauren"
     ],
     "eyebrow": "Names for your characters",
     "approach": {
@@ -2135,11 +2140,12 @@
         "Give orcs a clan or a battle surname.",
         "Moon and forest for night elves.",
         "Sun and flame for blood elves.",
+        "Earth, hoof and horn for tauren.",
         "Check it's free on your realm."
       ]
     },
     "startHeading": "Try these name generators",
-    "startIntro": "Use these tools to name orcs, elves and trolls for your next character. This site isn't connected to Blizzard.",
+    "startIntro": "Use these tools to name orcs, elves, trolls and tauren for your next character. This site isn't connected to Blizzard.",
     "examples": {
       "heading": "Examples",
       "items": [
@@ -2170,6 +2176,13 @@
           "verdict": "Short, sharp and easy to shout in a raid.",
           "breakdown": "Two short sounds split by an apostrophe, the classic troll pattern. Five characters means it's quick to type in chat, too.",
           "motif": "tusks"
+        },
+        {
+          "name": "Nalani Rootheart",
+          "type": "TAUREN",
+          "verdict": "A gentle name for a druid of Mulgore.",
+          "breakdown": "A soft first name that ends in a vowel, then a surname joining a part of a tree to the heart. Tauren surnames are often two plain words like this, from the land they love.",
+          "motif": "bull"
         }
       ]
     }
@@ -2679,6 +2692,7 @@
       "warhammer_orc",
       "wow_orc",
       "wow_troll",
+      "tauren",
       "blood_elf",
       "night_elf",
       "lotr_orc",

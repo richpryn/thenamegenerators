@@ -4,6 +4,7 @@
   "icon": "🐉",
   "category": "fantasy",
   "published": "2025-11-30",
+  "updated": "2026-11-30",
   "description": "Dragon names for fire, frost, storm, earth, shadow, sea and venom dragons, harsh or sleek, with an epithet if you want one: \"Vharuzul the Ashen\".",
   "seoKeywords": "dragon names, dragon name generator, fantasy dragon names, dnd dragon names, fire dragon names, ice dragon names, female dragon names, httyd dragon names, dragon species names, how to train your dragon dragon names, dragon species name generator, httyd dragon names female, female dragons, how to train your dragon names",
   "isPopular": true,
@@ -7029,7 +7030,13 @@
         "Keeper of the Burning Hoard",
         "the Living Furnace",
         "Devourer of Knights",
-        "Ruin of the Valley"
+        "Ruin of the Valley",
+        "Devourer of Forges",
+        "the Cinder King",
+        "Lord of Smoke",
+        "Kindler of Wars",
+        "Warden of the Fire Peaks",
+        "the Furnace Below"
       ],
       "frost": [
         "Warden of the Ice",
@@ -7046,7 +7053,13 @@
         "Bane of Travellers",
         "the Pale Hunger",
         "Lord of the Frozen Sea",
-        "the Winter Queen"
+        "the Winter Queen",
+        "the Pale Wing",
+        "Lord of the Frozen Fjords",
+        "Bane of Hearths",
+        "the Breath of Winter",
+        "Keeper of the Frost Gate",
+        "the Ice That Waits"
       ],
       "storm": [
         "Rider of the Storm",
@@ -7063,7 +7076,13 @@
         "Lord of the Peaks",
         "Wrecker of Fleets",
         "the Eye of the Storm",
-        "Flash Before the Crash"
+        "Flash Before the Crash",
+        "Lord of Gales",
+        "the Thunder in the Hills",
+        "Splitter of Oaks",
+        "the Storm Unending",
+        "Herald of the Squall",
+        "Breaker of Banners"
       ],
       "earth": [
         "Keeper of the Hoard",
@@ -7080,7 +7099,13 @@
         "the Patient Hoard",
         "King Under the Hill",
         "Lord of Caverns",
-        "the Earthquake"
+        "the Earthquake",
+        "the Deep Delver",
+        "Lord of the Hollow Hills",
+        "Crusher of Walls",
+        "the Stone Heart",
+        "Warden of the Roots",
+        "the Hill That Wakes"
       ],
       "shadow": [
         "Devourer of Light",
@@ -7097,7 +7122,13 @@
         "Bane of Lanterns",
         "the Eclipse",
         "the Nameless Terror",
-        "Lord of Dusk"
+        "Lord of Dusk",
+        "the Dark Between Stars",
+        "Lord of the Long Night",
+        "Snuffer of Candles",
+        "the Hidden Wing",
+        "Keeper of Secrets",
+        "the Night Without End"
       ],
       "sea": [
         "Terror of the Deep",
@@ -7114,7 +7145,13 @@
         "the Deep's Hunger",
         "Guardian of Pearls",
         "Lord of the Grey Sea",
-        "the Undertow"
+        "the Undertow",
+        "Lord of the Grey Swell",
+        "Bane of Harbours",
+        "Keeper of the Sunken Gold",
+        "the Storm Surge",
+        "Watcher of the Deeps",
+        "King of the Riptide"
       ],
       "venom": [
         "Bane of the Forest",
@@ -7131,7 +7168,13 @@
         "Bane of Healers",
         "the Sickness Below",
         "Keeper of the Black Pool",
-        "the Fever Wyrm"
+        "the Fever Wyrm",
+        "the Creeping Doom",
+        "Lord of the Stagnant Pools",
+        "Bane of Orchards",
+        "the Silent Sting",
+        "Keeper of the Poisoned Spring",
+        "the Fen Shadow"
       ],
       "light": [
         "Herald of the Dawn",
@@ -7148,7 +7191,13 @@
         "Eye of Noon",
         "the Lantern of the World",
         "Mender of Darkness",
-        "the Clear Sky"
+        "the Clear Sky",
+        "Lord of the Bright Sky",
+        "Warden of the Sunrise",
+        "Breaker of Darkness",
+        "Keeper of Hope",
+        "the Shining Wing",
+        "Bane of the Undead"
       ],
       "primordial": [
         "the First of All Dragons",
@@ -7163,7 +7212,13 @@
         "Witness of the First Dawn",
         "the Patient Dark",
         "Shaper of Continents",
-        "the Long Memory"
+        "the Long Memory",
+        "Older Than Stone",
+        "the Dream Before Time",
+        "Keeper of the World's Egg",
+        "the Breath of Creation",
+        "Sleeper at the Root of the World",
+        "Witness of the First Tide"
       ]
     },
     "species": {
@@ -11938,7 +11993,13 @@
         "Keeper of the Burning Hoard",
         "the Living Furnace",
         "Devourer of Knights",
-        "Ruin of the Valley"
+        "Ruin of the Valley",
+        "Devourer of Forges",
+        "the Cinder Queen",
+        "Lady of Smoke",
+        "Kindler of Wars",
+        "Warden of the Fire Peaks",
+        "the Furnace Below"
       ],
       "frost": [
         "Warden of the Ice",
@@ -11955,7 +12016,13 @@
         "Bane of Travellers",
         "the Pale Hunger",
         "Lady of the Frozen Sea",
-        "the Winter Queen"
+        "the Winter Queen",
+        "the Pale Wing",
+        "Lady of the Frozen Fjords",
+        "Bane of Hearths",
+        "the Breath of Winter",
+        "Keeper of the Frost Gate",
+        "the Ice That Waits"
       ],
       "storm": [
         "Rider of the Storm",
@@ -11972,7 +12039,13 @@
         "Lady of the Peaks",
         "Wrecker of Fleets",
         "the Eye of the Storm",
-        "Flash Before the Crash"
+        "Flash Before the Crash",
+        "Lady of Gales",
+        "the Thunder in the Hills",
+        "Splitter of Oaks",
+        "the Storm Unending",
+        "Herald of the Squall",
+        "Breaker of Banners"
       ],
       "earth": [
         "Keeper of the Hoard",
@@ -11989,7 +12062,13 @@
         "the Patient Hoard",
         "Queen Under the Hill",
         "Lady of Caverns",
-        "the Earthquake"
+        "the Earthquake",
+        "the Deep Delver",
+        "Lady of the Hollow Hills",
+        "Crusher of Walls",
+        "the Stone Heart",
+        "Warden of the Roots",
+        "the Hill That Wakes"
       ],
       "shadow": [
         "Devourer of Light",
@@ -12006,7 +12085,13 @@
         "Bane of Lanterns",
         "the Eclipse",
         "the Nameless Terror",
-        "Lady of Dusk"
+        "Lady of Dusk",
+        "the Dark Between Stars",
+        "Lady of the Long Night",
+        "Snuffer of Candles",
+        "the Hidden Wing",
+        "Keeper of Secrets",
+        "the Night Without End"
       ],
       "sea": [
         "Terror of the Deep",
@@ -12023,7 +12108,13 @@
         "the Deep's Hunger",
         "Guardian of Pearls",
         "Lady of the Grey Sea",
-        "the Undertow"
+        "the Undertow",
+        "Lady of the Grey Swell",
+        "Bane of Harbours",
+        "Keeper of the Sunken Gold",
+        "the Storm Surge",
+        "Watcher of the Deeps",
+        "Queen of the Riptide"
       ],
       "venom": [
         "Bane of the Forest",
@@ -12040,7 +12131,13 @@
         "Bane of Healers",
         "the Sickness Below",
         "Keeper of the Black Pool",
-        "the Fever Wyrm"
+        "the Fever Wyrm",
+        "the Creeping Doom",
+        "Lady of the Stagnant Pools",
+        "Bane of Orchards",
+        "the Silent Sting",
+        "Keeper of the Poisoned Spring",
+        "the Fen Shadow"
       ],
       "light": [
         "Herald of the Dawn",
@@ -12057,7 +12154,13 @@
         "Eye of Noon",
         "the Lantern of the World",
         "Mender of Darkness",
-        "the Clear Sky"
+        "the Clear Sky",
+        "Lady of the Bright Sky",
+        "Warden of the Sunrise",
+        "Breaker of Darkness",
+        "Keeper of Hope",
+        "the Shining Wing",
+        "Bane of the Undead"
       ],
       "primordial": [
         "the First of All Dragons",
@@ -12072,7 +12175,13 @@
         "Witness of the First Dawn",
         "the Patient Dark",
         "Shaper of Continents",
-        "the Long Memory"
+        "the Long Memory",
+        "Older Than Stone",
+        "the Dream Before Time",
+        "Keeper of the World's Egg",
+        "the Breath of Creation",
+        "Sleeper at the Root of the World",
+        "Witness of the First Tide"
       ]
     }
   },
