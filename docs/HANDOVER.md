@@ -74,6 +74,11 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - 29 Nov (later): Rich ruled "If they are real names don't leave them out": real-name pages now keep slang, brand, word and famous single names; only whole famous pairings are blocked, women's surnames (Kaur, Begum) follow girls' names only. Still left as editorial choices (on Site Jobs): Polish page uses Polish spellings only; Italian town lists drop non-citizens; Arabic list leaves out European names. Middle Name can't block a clash between a typed first name and a middle name (Olivia Rodrigo).
 - Removed "random name generator" from character_name's seoKeywords so it doesn't compete with random_name.
 
+### 30 Nov: weekly run
+- **New:** tauren (Warcraft and Pop Culture hubs, `bull` drawing): gender, Class (druid, shaman, warrior, hunter, Sunwalker paladin) and format (full, first, surname, funny). Canon ban list from ~35k warcraft.wiki.gg titles (that wiki's API is reachable; wowpedia.fandom is blocked), plus sibling-page words (orc, minotaur…). Linked from the Troll and Minotaur articles. Note: an "any" option needs its own `cases` entry in a switch; a `{filter}` path like `surnames.{calling}` with calling = any hides the option on the page.
+- **Names added** (updated 30 Nov): cafe +66 (puns, French, Italian, one-word), business +73 (across all ten themes), dragon +54 epithet titles (with Lady/Queen forms).
+- **Ideas** for Rich: `tng-ideas-2026-11-30` on Site Jobs.
+
 ### Backlog (approved by Rich; build one a week)
 - **Franchise and character pages:** WoW Dwarf, WoW Tauren, funny WoW names by class, FF14 Viera, Transformers-style, funny Marvel Rivals, Sims names. Write these "in the style of", with original names only.
 - **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
