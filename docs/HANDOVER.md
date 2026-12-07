@@ -81,8 +81,14 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Drawings:** Rich said yes to new art for the quick-win pages. Seven SVGs drawn and sent as a sheet for approval (`tng-art-quickwins`), not live yet: cocktail-glass (drink), sailing-boat (boat), motorcycle-helmet (motorcycle_club), clown-face (clown), luchador-mask (wrestling), newspaper (newspaper), scimitar (redguard). The SVG source is copied in `docs/redesign/pending-motifs.json`; once approved, add them to MOTIFS and map them in illustrations.json.
 - **Email:** Brevo still rewrites links; recommendation on `tng-brevo-click-tracking` (Zoho Mail Lite as Gmail's "Send mail as" SMTP; Google Workspace as the alternative). Rich chooses and signs up.
 
+### 7 Dec: weekly run
+- **Jobs now live in HQ** (Site Jobs retired 3 Dec): start with `curl -s https://hq.boldlyglowmedia.com/api/v1/agent/guide`, then `/brief?site=tng`. Approval jobs that Rich has ticked can't be edited by agents; note progress here instead. Log shipped work as plan items (`PUT /plan/<key>`).
+- **New:** valentines_team (`posts/valentines-team-name-generator.html`, events hub, `rose` drawing). Styles: quiz puns, lovestruck, Team… colour teams, friends' group (Galentine's and group chat names). 200+ per style; ban list covers brands (Love Hearts, Love Island, Hallmark), TV and film titles, and rude words. No repeats with quiz_team, christmas_team, team_name and seven other sibling pages. Linked from the Quiz Team and Group Name articles.
+- **Names added** (updated 7 Dec): brand +51 words across 16 categories, company +53 two-word names, accounting_business +52 phrases and words. Epithet was tried first, but its lists are close to full (most new candidates were already there).
+- **Ideas:** `tng-ideas-2026-12-07` in HQ, waiting for Rich (chicken/hen, pet fish, bowling team, golf society, rugby/Six Nations fantasy team).
+
 ### Backlog (approved by Rich; build one a week)
-- **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** Valentine's Team Name Generator (events hub; must be live by early January), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
+- **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** ~~Valentine's Team Name Generator~~ (live 7 Dec), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
 - **Franchise and character pages:** WoW Dwarf, WoW Tauren, funny WoW names by class, FF14 Viera, Transformers-style, funny Marvel Rivals, Sims names. Write these "in the style of", with original names only.
 - **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
 - **Game extras:** Minecraft (skin, boss, build, potion, YouTube channel, modpack, map) and Elden Ring weapon and boss names.
