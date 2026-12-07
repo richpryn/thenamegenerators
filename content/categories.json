@@ -105,6 +105,7 @@
     "generators": [
       "event",
       "christmas_team",
+      "valentines_team",
       "quiz_team",
       "gritter",
       "team_name",

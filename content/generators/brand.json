@@ -4,6 +4,7 @@
   "icon": "🏷️",
   "category": "organizations",
   "published": "2025-12-01",
+  "updated": "2026-12-07",
   "description": "Brand and product names sorted by industry and feel, from tech and luxury to food, fashion and outdoor, as one word or with a product word (Juniper Botanicals).",
   "seoKeywords": "brand name generator, brand names, product name generator, product names, brand name ideas, brandable names, clothing brand names",
   "isPopular": true,
@@ -347,7 +348,11 @@
         "Voxel",
         "Waveguide",
         "Wireframe",
-        "Epsilon"
+        "Epsilon",
+        "Abacus",
+        "Cogwheel",
+        "Interlock",
+        "Manifold"
       ],
       "luxury_premium": [
         "Luxe",
@@ -575,7 +580,11 @@
         "Doubloon",
         "Ducat",
         "Guinea",
-        "Assay"
+        "Assay",
+        "Chateau",
+        "Livery",
+        "Peerage",
+        "Embossed"
       ],
       "nature_organic": [
         "Terra",
@@ -1027,7 +1036,12 @@
         "Playmaker",
         "Midfield",
         "Header",
-        "Sweeper"
+        "Sweeper",
+        "Rower",
+        "Halfway",
+        "Stopwatch",
+        "Wicket",
+        "Trailblaze"
       ],
       "modern_minimalist": [
         "Mono",
@@ -1251,7 +1265,9 @@
         "Third",
         "Small",
         "Light",
-        "Low"
+        "Low",
+        "Plainsong",
+        "Linear"
       ],
       "food_beverage": [
         "Zest",
@@ -1487,7 +1503,10 @@
         "Kefir",
         "Espresso",
         "Cortado",
-        "Mocha"
+        "Mocha",
+        "Gingersnap",
+        "Kipper",
+        "Biscuit"
       ],
       "creative_artistic": [
         "Canvas",
@@ -1945,7 +1964,9 @@
         "After Dark",
         "Small Hours",
         "Late Night",
-        "Street Food"
+        "Street Food",
+        "Hoarding",
+        "Yard"
       ],
       "ocean_maritime": [
         "Pacific",
@@ -2169,7 +2190,9 @@
         "Sea Lavender",
         "Marram",
         "Sea Holly",
-        "Eelgrass"
+        "Eelgrass",
+        "Groyne",
+        "Pontoon"
       ],
       "desert_earth": [
         "Sahara",
@@ -2393,7 +2416,8 @@
         "Red Earth",
         "Geode",
         "Ammonite",
-        "Trilobite"
+        "Trilobite",
+        "Pueblo"
       ],
       "space_cosmic": [
         "Cosmos",
@@ -2620,7 +2644,11 @@
         "Half Moon",
         "Full Moon",
         "Waxing",
-        "Waning"
+        "Waning",
+        "Gravitas",
+        "Albedo",
+        "Azimuth",
+        "Ionosphere"
       ],
       "heritage_vintage": [
         "Classic",
@@ -2848,7 +2876,13 @@
         "Glover",
         "Cutler",
         "Weaver",
-        "Maltster"
+        "Maltster",
+        "Typeset",
+        "Hansom",
+        "Hatbox",
+        "Pocketwatch",
+        "Steamship",
+        "Whistlestop"
       ],
       "energy_power": [
         "Dynamo",
@@ -3074,7 +3108,8 @@
         "Power Cell",
         "Fuel Cell",
         "Hydrogen",
-        "Electrolyte"
+        "Electrolyte",
+        "Conductor"
       ],
       "fashion_style": [
         "Chic",
@@ -3314,7 +3349,8 @@
         "Dusty Pink",
         "Olive",
         "Mustard",
-        "Cinnamon"
+        "Cinnamon",
+        "Pintuck"
       ],
       "health_wellness": [
         "Vigour",
@@ -3536,7 +3572,10 @@
         "Clean Slate",
         "Deep Rest",
         "Slow Living",
-        "Quiet Mind"
+        "Quiet Mind",
+        "Rested",
+        "Lightness",
+        "Bloomwell"
       ],
       "adventure_outdoor": [
         "Hike",
@@ -3764,7 +3803,12 @@
         "Wild Places",
         "Long Trail",
         "Open Road",
-        "Off Grid"
+        "Off Grid",
+        "Signpost",
+        "Coastpath",
+        "Hillwalk",
+        "Headtorch",
+        "Yomp"
       ],
       "home_living": [
         "Haven",
@@ -3996,7 +4040,9 @@
         "Sash Window",
         "Skylight",
         "Floorboard",
-        "Parquet"
+        "Parquet",
+        "Stairway",
+        "Saltbox"
       ],
       "entertainment_media": [
         "Stage",
@@ -4231,7 +4277,13 @@
         "Fade In",
         "Slow Motion",
         "Time Lapse",
-        "Story Arc"
+        "Story Arc",
+        "Rerun",
+        "Backlot",
+        "Boxset",
+        "Callback",
+        "Newsreel",
+        "Rollcall"
       ]
     },
     "endings": {
