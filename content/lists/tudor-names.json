@@ -1,0 +1,914 @@
+{
+  "title": "Tudor Names",
+  "seoTitle": "Tudor Names: 99 Real Girl and Boy Names | The Name Generators",
+  "description": "Real names from Tudor England, 1485–1603: Elizabeth, Joan, Lettice, Thomasin, John, Ambrose and Gervase, from parish registers and tax rolls, with meanings.",
+  "section": "heritage",
+  "published": "2026-12-14",
+  "motif": "rose",
+  "intro": "<p>Every name here was really used in England under the Tudors (1485–1603). Each one turns up in Tudor records: Scott Smith-Bannister's study of baptisms in 40 parish registers, the London tax rolls of 1541, 1576 and 1582, or the index of probate cases in the Prerogative Court of Canterbury for 1581–1595, or name lists drawn from them. Alongside the very common names (John, Thomas, Elizabeth, Joan) you'll find rarer ones that people really had, such as Lettice, Frideswide, Ambrose and Gervase.</p><p>Meanings come from Behind the Name. We've marked the ones that are disputed, and we've left out names that are often called Tudor but that we couldn't find before 1603.</p>",
+  "groups": [
+    {
+      "heading": "Tudor girl names",
+      "gender": "girl",
+      "names": [
+        {
+          "name": "Elizabeth",
+          "meaning": "'my God is an oath'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "top of the parish registers in every decade from the 1550s"
+        },
+        {
+          "name": "Joan",
+          "meaning": "feminine of John, 'God is gracious'",
+          "origin": "Old French, from Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "first in the registers of 1538–49, then slowly fading"
+        },
+        {
+          "name": "Agnes",
+          "meaning": "'chaste'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "third most common girls' name of the 1500s"
+        },
+        {
+          "name": "Margaret",
+          "meaning": "'pearl'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the top name among poor women in Norwich in 1570"
+        },
+        {
+          "name": "Alice",
+          "meaning": "'noble', through Old French Aalis from Germanic Adalheidis",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "still in the top ten, but beginning its long decline"
+        },
+        {
+          "name": "Anne",
+          "meaning": "from Hebrew Hannah, 'favour, grace'",
+          "origin": "Hebrew, via French",
+          "status": "attested",
+          "source": "behind",
+          "note": "known since the 1200s but only popular from the 1500s"
+        },
+        {
+          "name": "Mary",
+          "meaning": "uncertain; probably from Egyptian, perhaps 'beloved'",
+          "origin": "Hebrew, via Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "mid-table under the Tudors; it overtook Elizabeth by the 1650s"
+        },
+        {
+          "name": "Jane",
+          "meaning": "a medieval form of Jehanne, feminine of John, 'God is gracious'",
+          "origin": "Old French, from Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "eighth in the 1500s; it overtook Joan in the 1600s"
+        },
+        {
+          "name": "Katherine",
+          "meaning": "uncertain; long linked with Greek katharos, 'pure'",
+          "origin": "Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "in the top ten in most decades of the century"
+        },
+        {
+          "name": "Margery",
+          "meaning": "a medieval form of Margaret, 'pearl'",
+          "origin": "Old French",
+          "status": "attested",
+          "source": "behind",
+          "note": "tenth over the 1500s as a whole"
+        },
+        {
+          "name": "Edith",
+          "meaning": "ead 'wealth, fortune' + guth 'battle'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "tenth in the 1540s, then out of the top ten"
+        },
+        {
+          "name": "Elinor",
+          "meaning": "uncertain; possibly 'the other Aenor'",
+          "origin": "Occitan",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "a common Tudor spelling of Eleanor, tenth in the 1570s"
+        },
+        {
+          "name": "Isabel",
+          "meaning": "a medieval form of Elizabeth, 'my God is an oath'",
+          "origin": "Occitan, from Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "back in the top ten in the 1580s and 1590s"
+        },
+        {
+          "name": "Dorothy",
+          "meaning": "from Dorothea, 'gift of God'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "in English use from the 1500s"
+        },
+        {
+          "name": "Joyce",
+          "meaning": "from the Breton name Judoc, 'lord'",
+          "origin": "Breton, via French",
+          "status": "attested",
+          "source": "behind",
+          "note": "once a man's name, by now given to girls"
+        },
+        {
+          "name": "Helen",
+          "meaning": "uncertain; probably 'torch'",
+          "origin": "Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "ninth among poor women in Norwich in 1570"
+        },
+        {
+          "name": "Susanna",
+          "meaning": "'lily'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "the spelling Susan became usual later"
+        },
+        {
+          "name": "Christian",
+          "meaning": "'Christian'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "found for both women and men in the 1580s"
+        },
+        {
+          "name": "Sybil",
+          "meaning": "'prophetess'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "still found, though it grew rarer after the Reformation"
+        },
+        {
+          "name": "Frances",
+          "meaning": "feminine of Francis, 'Frenchman'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "Frances and Francis weren't kept apart by spelling until the 1600s"
+        },
+        {
+          "name": "Lucy",
+          "meaning": "'light', from Latin lux",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "in England since the 1100s"
+        },
+        {
+          "name": "Grace",
+          "meaning": "'grace', from Latin gratia",
+          "origin": "English, from Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "already in the top 50 in the 1560s, before the Puritan fashion"
+        },
+        {
+          "name": "Thomasin",
+          "meaning": "feminine of Thomas, 'twin'",
+          "origin": "Aramaic, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "often written Thomasina"
+        },
+        {
+          "name": "Barbara",
+          "meaning": "'foreign'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "said to have grown rare after the Reformation, but still in late Tudor records"
+        },
+        {
+          "name": "Magdalen",
+          "meaning": "'of Magdala', after Mary Magdalene",
+          "origin": "Aramaic, via Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Audrey",
+          "meaning": "a medieval form of Æthelthryth, æthel 'noble' + thryth 'strength'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "records sometimes give the older form Etheldreda"
+        },
+        {
+          "name": "Blanche",
+          "meaning": "'white, fair'",
+          "origin": "Old French",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Ursula",
+          "meaning": "'little bear'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "after the legendary martyr Saint Ursula"
+        },
+        {
+          "name": "Martha",
+          "meaning": "'the lady, the mistress'",
+          "origin": "Aramaic",
+          "status": "attested",
+          "source": "behind",
+          "note": "not used in England until after the Reformation"
+        },
+        {
+          "name": "Judith",
+          "meaning": "'Jewish woman'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "uncommon until after the Reformation"
+        },
+        {
+          "name": "Bridget",
+          "meaning": "'the exalted one'",
+          "origin": "Irish",
+          "status": "attested",
+          "source": "behind",
+          "note": "after Saint Brigid of Kildare"
+        },
+        {
+          "name": "Cecily",
+          "meaning": "from the Roman family name Caecilius, from caecus, 'blind'",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "seventh among poor women in Norwich in 1570"
+        },
+        {
+          "name": "Constance",
+          "meaning": "'constancy'",
+          "origin": "Latin, via French",
+          "status": "attested",
+          "source": "talan"
+        },
+        {
+          "name": "Prudence",
+          "meaning": "from Latin Prudentia, 'prudence'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "used before the Puritans made it popular in the 1600s"
+        },
+        {
+          "name": "Rose",
+          "meaning": "'fame' + 'kind, type', later taken as the flower",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Sarah",
+          "meaning": "'lady, princess, noblewoman'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "came into English use after the Reformation"
+        },
+        {
+          "name": "Winifred",
+          "meaning": "uncertain; probably from the Welsh name Gwenfrewi",
+          "origin": "Welsh, via Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "after a Welsh saint whose well was a place of pilgrimage"
+        },
+        {
+          "name": "Faith",
+          "meaning": "'faith', from Latin fido, 'to trust'",
+          "origin": "English, from Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "one of the earliest virtue names, still rare before 1600"
+        },
+        {
+          "name": "Charity",
+          "meaning": "'dearness, love', from Latin caritas",
+          "origin": "English, from Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "already in the top 50 in the 1560s and 1570s"
+        },
+        {
+          "name": "Lettice",
+          "meaning": "'joy', from Latin laetitia",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "behind",
+          "note": "found in the London tax rolls of 1541–82"
+        },
+        {
+          "name": "Mildred",
+          "meaning": "milde 'gentle' + thryth 'strength'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "a rare Old English survival"
+        },
+        {
+          "name": "Rebecca",
+          "meaning": "probably from a Semitic root meaning 'join, tie'",
+          "origin": "Hebrew",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "came into use after the Reformation"
+        },
+        {
+          "name": "Tabitha",
+          "meaning": "'gazelle'",
+          "origin": "Aramaic",
+          "status": "attested",
+          "source": "behind",
+          "note": "its Greek translation in the New Testament is Dorcas"
+        },
+        {
+          "name": "Frideswide",
+          "meaning": "frith 'peace' + swith 'strong'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "after the Oxford saint; in the top 50 of the 1560s and 1570s"
+        },
+        {
+          "name": "Fortune",
+          "meaning": "'luck', from Latin fortuna",
+          "origin": "French, from Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Amy",
+          "meaning": "'beloved'",
+          "origin": "Old French, from Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "used in the Middle Ages, though not common"
+        },
+        {
+          "name": "Rachel",
+          "meaning": "'ewe'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Clemence",
+          "meaning": "'merciful, gentle'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "rare after the 1600s"
+        },
+        {
+          "name": "Avis",
+          "meaning": "from a Germanic root of unknown meaning; linked with Latin avis, 'bird'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the medieval Avice, still in the top 50 of the 1560s and 1570s"
+        }
+      ]
+    },
+    {
+      "heading": "Tudor boy names",
+      "gender": "boy",
+      "names": [
+        {
+          "name": "John",
+          "meaning": "'God is gracious'",
+          "origin": "Hebrew, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the top boys' name all century, about one man in five"
+        },
+        {
+          "name": "Thomas",
+          "meaning": "'twin'",
+          "origin": "Aramaic, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "second or third all century"
+        },
+        {
+          "name": "William",
+          "meaning": "'will, desire' + 'helmet, protection'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "second or third all century"
+        },
+        {
+          "name": "Richard",
+          "meaning": "'ruler' + 'hard, brave'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "fourth or fifth all century"
+        },
+        {
+          "name": "Robert",
+          "meaning": "'fame' + 'bright'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "fourth or fifth all century"
+        },
+        {
+          "name": "Henry",
+          "meaning": "'home ruler'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "often said Harry"
+        },
+        {
+          "name": "George",
+          "meaning": "'farmer, earthworker'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "eighth in the registers of 1538–99, earlier than often thought"
+        },
+        {
+          "name": "Edward",
+          "meaning": "ead 'wealth, fortune' + weard 'guard'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "seventh in the 1500s"
+        },
+        {
+          "name": "Nicholas",
+          "meaning": "'victory of the people'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "sixth in 1538 but barely tenth by 1599"
+        },
+        {
+          "name": "James",
+          "meaning": "from Hebrew Yaʿaqov (Jacob)",
+          "origin": "Hebrew, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "tenth in the 1500s; more popular after James I came south in 1603"
+        },
+        {
+          "name": "Francis",
+          "meaning": "'Frenchman'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "not regularly used in Britain until the 1500s"
+        },
+        {
+          "name": "Christopher",
+          "meaning": "'bearing Christ'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "in general use from the 1400s"
+        },
+        {
+          "name": "Edmund",
+          "meaning": "ead 'wealth, fortune' + mund 'protection'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "less common after the 1400s, but still widely used"
+        },
+        {
+          "name": "Roger",
+          "meaning": "'fame' + 'spear'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "just outside the top ten"
+        },
+        {
+          "name": "Peter",
+          "meaning": "'stone'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "the older form Piers was giving way to Peter"
+        },
+        {
+          "name": "Anthony",
+          "meaning": "from the Roman family name Antonius, of unknown meaning",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "just outside the top ten"
+        },
+        {
+          "name": "Ralph",
+          "meaning": "'counsel' + 'wolf'",
+          "origin": "Old Norse and Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "also spelled Rafe or Rauf, to match how it was said"
+        },
+        {
+          "name": "Walter",
+          "meaning": "'power' + 'army'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Bernard",
+          "meaning": "'bear' + 'hard, brave'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "often written Barnard"
+        },
+        {
+          "name": "Hugh",
+          "meaning": "'mind, thought, spirit'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Humphrey",
+          "meaning": "'bear cub' + 'peace'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in the London tax rolls of 1541–82"
+        },
+        {
+          "name": "Stephen",
+          "meaning": "'crown, wreath'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "often spelled Steven"
+        },
+        {
+          "name": "Philip",
+          "meaning": "'friend of horses'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Philip II of Spain's attempted invasion made it less popular"
+        },
+        {
+          "name": "Matthew",
+          "meaning": "from Mattithiah, 'gift of Yahweh'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Lawrence",
+          "meaning": "'from Laurentum', a town in ancient Italy",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "also spelled Laurence"
+        },
+        {
+          "name": "Giles",
+          "meaning": "'young goat'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Andrew",
+          "meaning": "'manly'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Leonard",
+          "meaning": "'lion' + 'brave, hardy'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Rowland",
+          "meaning": "'fame' + 'land'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "some think the second part meant 'brave'"
+        },
+        {
+          "name": "Michael",
+          "meaning": "'who is like God?'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Arthur",
+          "meaning": "unknown; perhaps Celtic 'bear', or a Roman family name",
+          "origin": "Celtic or Latin",
+          "status": "uncertain",
+          "source": "behind"
+        },
+        {
+          "name": "Jerome",
+          "meaning": "'sacred name'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Oliver",
+          "meaning": "uncertain; perhaps Latin oliva, 'olive tree'",
+          "origin": "Old French",
+          "status": "uncertain",
+          "source": "behind"
+        },
+        {
+          "name": "Gregory",
+          "meaning": "'watchful, alert'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Gabriel",
+          "meaning": "'God is my strong man'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Ambrose",
+          "meaning": "'immortal'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "after Saint Ambrose of Milan"
+        },
+        {
+          "name": "Jasper",
+          "meaning": "uncertain; perhaps 'treasurer'",
+          "origin": "Persian, via Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the name given to one of the three kings"
+        },
+        {
+          "name": "Valentine",
+          "meaning": "'strong, vigorous, healthy'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "used occasionally since the 1100s"
+        },
+        {
+          "name": "Lancelot",
+          "meaning": "uncertain; perhaps a French diminutive of Lanzo",
+          "origin": "Old French",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "from the Arthurian stories"
+        },
+        {
+          "name": "Marmaduke",
+          "meaning": "uncertain; possibly from the Irish name Máel Máedóc",
+          "origin": "Irish",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "a traditional Yorkshire name"
+        },
+        {
+          "name": "Gervase",
+          "meaning": "uncertain; perhaps from Germanic ger, 'spear'",
+          "origin": "Latin, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "also written Jarvis"
+        },
+        {
+          "name": "Fulke",
+          "meaning": "'people'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "also found as Fulk"
+        },
+        {
+          "name": "Cuthbert",
+          "meaning": "'known, familiar' + 'bright'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "kept alive by Saint Cuthbert of Lindisfarne"
+        },
+        {
+          "name": "Clement",
+          "meaning": "'merciful, gentle'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Erasmus",
+          "meaning": "'beloved, desired'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Zachary",
+          "meaning": "from Zechariah, 'Yahweh remembers'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "common only after the Reformation"
+        },
+        {
+          "name": "Nathaniel",
+          "meaning": "'God has given'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "in regular use from the Reformation on"
+        },
+        {
+          "name": "Samuel",
+          "meaning": "'name of God', or possibly 'God has heard'",
+          "origin": "Hebrew",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "two explanations are given for the first part"
+        },
+        {
+          "name": "Abraham",
+          "meaning": "'father of many'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Tobias",
+          "meaning": "from Tobiah, 'Yahweh is good'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Toby for short"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Named for a godparent",
+      "content": "<p>A Tudor baby was usually christened within a few days of birth, and the name was very often a godparent's. Scott Smith-Bannister, who studied 122,710 names in 40 parish registers from 1538 to 1700, found that naming children after their godparents was the most important pattern of the time. A summary of his figures puts it at about 75 to 85 per cent of children, where both names are known. In the 1600s the habit shifted towards naming children after their parents.</p><p>Parents often chose godparents of higher standing than themselves, or a grandparent, aunt or uncle, and the child took that person's name. So the same family and local names were passed round again and again.</p>"
+    },
+    {
+      "heading": "How few names people shared",
+      "content": "<p>Parish registers began when Thomas Cromwell ordered every parish to keep a record of baptisms, marriages and burials on 5 September 1538. They show a small pool. The ten most common boys' names from 1538 to 1599 were John, Thomas, William, Robert, Richard, Henry, Edward, George, Nicholas and James. For girls they were Elizabeth, Joan, Agnes, Margaret, Alice, Anne, Mary, Jane, Catherine and Margery.</p><p>Brian M. Scott counted every name in the Prerogative Court of Canterbury's index for 1581–1595. John was the name of 20.3 per cent of the men, Thomas 13.4 per cent and William 13.1 per cent, so about five men in eight had one of the top five names. Elizabeth, the top woman's name, came to about 14 per cent. For both men and women, the 15 most common names covered about 80 per cent of people.</p>"
+    },
+    {
+      "heading": "Bible names after the Reformation",
+      "content": "<p>The break with Rome brought Old Testament and other Bible names into use: Sarah, Martha, Judith, Rebecca, Tabitha, Nathaniel and Zachary all became more common after the Reformation. The Puritan virtue names came mostly later. Grace and Charity were already in Smith-Bannister's top 50 for the 1560s and 1570s, and Faith and Prudence turn up in the 1580s, but most virtue names and the more unusual Bible names weren't much used until the 1630s and 1640s. Even in the most Puritan districts, only about one child in six was given either kind.</p><p>So a character called Temperance or Bathsheba belongs more to the Stuart age than the Tudor one. For a Tudor story, a Margaret or a Thomas is much more typical.</p>"
+    },
+    {
+      "heading": "Using a Tudor name today",
+      "content": "<p>Many of these names are in use again: Elizabeth, Anne, Alice, Edith, Arthur and Oliver have never really gone away. Others would stand out now: Lettice ('joy'), Thomasin, Joyce, Clemence, Frideswide, Ambrose, Gervase and Marmaduke. The ranking shown with each name is its recent position in England and Wales, so you can see which are popular again.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What were the most popular Tudor names?",
+      "answer": "For boys, John, Thomas, William, Robert and Richard, followed by Henry, Edward, George, Nicholas and James. For girls, Elizabeth, Joan, Agnes, Margaret and Alice, followed by Anne, Mary, Jane, Catherine and Margery. These are the top ten in English parish registers from 1538 to 1599."
+    },
+    {
+      "question": "What are some unusual Tudor girl names?",
+      "answer": "Lettice, Thomasin, Frideswide, Clemence, Fortune, Joyce and Avis all appear in Tudor records but are rare today."
+    },
+    {
+      "question": "Did the Tudors have middle names?",
+      "answer": "Almost never. Second given names were very rare in England before 1600, and most of the few known cases were nobles or people born abroad. A Tudor would have one first name and a surname."
+    }
+  ],
+  "generators": [
+    "medieval",
+    "last_name",
+    "character_name"
+  ],
+  "reference": [
+    "medieval-english-names",
+    "how-surnames-began",
+    "patronymic-names"
+  ],
+  "lists": [
+    "medieval-names",
+    "old-english-names",
+    "victorian-names"
+  ],
+  "sources": [
+    {
+      "id": "smith-bannister",
+      "author": "Scott Smith-Bannister",
+      "title": "Names and Naming Patterns in England, 1538–1700",
+      "publisher": "Oxford University Press",
+      "year": "1997"
+    },
+    {
+      "id": "tudor-boys",
+      "title": "The most popular boys' names in Tudor England",
+      "publisher": "Medievalists.net",
+      "year": "2015",
+      "url": "https://www.medievalists.net/2015/11/the-most-popular-boys-names-in-tudor-england/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "tudor-girls",
+      "title": "The most popular girls' names in Tudor England",
+      "publisher": "Medievalists.net",
+      "year": "2025",
+      "url": "https://www.medievalists.net/2025/06/girls-names-tudor-england/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "pcca",
+      "author": "Talan Gwynek (Brian M. Scott)",
+      "title": "Late Sixteenth Century English Given Names",
+      "publisher": "Academy of S. Gabriel",
+      "year": "1999",
+      "url": "https://s-gabriel.org/names/talan/eng16/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "tudorlondon",
+      "author": "Sara L. Uckelman",
+      "title": "Dictionary of Tudor London Names",
+      "year": "2014",
+      "url": "http://www.ellipsis.cx/~liana/names/english/tudorlondon.pdf",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "laning",
+      "author": "Chris Laning",
+      "title": "Faire Names for English Folk: Late Sixteenth Century English Names",
+      "publisher": "Academy of S. Gabriel",
+      "year": "2000",
+      "url": "https://www.s-gabriel.org/names/christian/fairnames/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "registers",
+      "title": "Early parish registers",
+      "publisher": "Surrey History Centre",
+      "url": "https://surreycc.gov.uk/culture-and-leisure/history-centre/marvels/early-parish-registers",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "talan",
+      "author": "Talan Gwynek (Brian M. Scott)",
+      "title": "Feminine Given Names in A Dictionary of English Surnames",
+      "publisher": "Academy of S. Gabriel",
+      "year": "1994",
+      "url": "http://www.s-gabriel.org/names/talan/reaney/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "behind",
+      "title": "Behind the Name: the etymology and history of first names",
+      "url": "https://www.behindthename.com/",
+      "accessed": "2026-12-14"
+    }
+  ]
+}

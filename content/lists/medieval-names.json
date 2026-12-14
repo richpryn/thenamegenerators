@@ -1,0 +1,1019 @@
+{
+  "title": "Medieval Names",
+  "seoTitle": "Medieval Names: 114 Real Girl and Boy Names | The Name Generators",
+  "description": "Real names from medieval England: Alice, Matilda, Avice, Hugh, Ralph and Fulk, plus pet forms like Hob, Wat and Malkin, with checked meanings.",
+  "section": "heritage",
+  "published": "2026-12-14",
+  "motif": "castle-hill",
+  "intro": "<p>These are names people really had in England between the Norman Conquest of 1066 and the end of the Middle Ages in 1485. Most came with the Normans or with the cult of the saints, so you'll find William, Hugh, Alice and Matilda next to rarer ones such as Amice, Idonea, Fulk and Wymond. The last group is the pet forms people used in everyday speech, like Hob, Wat and Malkin.</p><p>We checked the meanings against Behind the Name and against Talan Gwynek's index of women's names in Reaney and Wilson's <em>Dictionary of English Surnames</em>, which gives the years each name turns up in records. Where scholars disagree about what a name means, we say so.</p>",
+  "groups": [
+    {
+      "heading": "Medieval girl names",
+      "gender": "girl",
+      "names": [
+        {
+          "name": "Alice",
+          "meaning": "'noble', through Old French Aalis from the Germanic name Adalheidis",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "the most common woman's name in Henry III's Fine Rolls, just ahead of Matilda"
+        },
+        {
+          "name": "Matilda",
+          "meaning": "'strength' + 'battle'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "second in the Fine Rolls; Henry I's wife and his daughter, the Empress, both bore it"
+        },
+        {
+          "name": "Maud",
+          "meaning": "the everyday medieval form of Matilda",
+          "origin": "Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "rare after the 1300s until the Victorians brought it back"
+        },
+        {
+          "name": "Agnes",
+          "meaning": "'pure, chaste'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "third in the Fine Rolls, after the early martyr Saint Agnes"
+        },
+        {
+          "name": "Annis",
+          "meaning": "the medieval English form of Agnes",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Margaret",
+          "meaning": "'pearl'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "fourth in the Fine Rolls; Saint Margaret was called on in childbirth"
+        },
+        {
+          "name": "Margery",
+          "meaning": "a French form of Margaret, 'pearl'",
+          "origin": "Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "already treated as a separate name in the 1200s"
+        },
+        {
+          "name": "Joan",
+          "meaning": "feminine of John, 'God is gracious'",
+          "origin": "Old French, from Hebrew",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "fifth in the Fine Rolls, long before Joan of Arc"
+        },
+        {
+          "name": "Isabel",
+          "meaning": "a medieval form of Elizabeth, 'my God is an oath'",
+          "origin": "Occitan, from Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "popular after King John married Isabella of Angoulême"
+        },
+        {
+          "name": "Emma",
+          "meaning": "'whole, great'",
+          "origin": "Germanic, via Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "known in England before 1066 through Queen Emma, and common after it"
+        },
+        {
+          "name": "Beatrice",
+          "meaning": "probably 'traveller', later linked with Latin beatus, 'blessed'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the 'blessed' sense came from a later change of spelling"
+        },
+        {
+          "name": "Mabel",
+          "meaning": "'lovable', a short form of Amabel",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "ninth in the Fine Rolls"
+        },
+        {
+          "name": "Amabel",
+          "meaning": "'loving', from Latin amabilis",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded as Amabilia in 1185"
+        },
+        {
+          "name": "Cecily",
+          "meaning": "from the Roman family name Caecilius, from caecus, 'blind'",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "the usual medieval English form of Cecilia"
+        },
+        {
+          "name": "Gillian",
+          "meaning": "the English form of Juliana, from the Roman family name Julius",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "in use from the 1200s; Julius itself has no agreed meaning"
+        },
+        {
+          "name": "Avice",
+          "meaning": "from a Germanic root of unknown meaning; linked at the time with Latin avis, 'bird'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the 'bird' link is a medieval association, not the origin"
+        },
+        {
+          "name": "Amice",
+          "meaning": "'friend', from Latin amicus",
+          "origin": "Latin, via French",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded as Amicia in 1189"
+        },
+        {
+          "name": "Idonea",
+          "meaning": "probably from Old Norse Iðunn, Latinised to look like idonea, 'suitable'",
+          "origin": "Old Norse, Latinised",
+          "status": "uncertain",
+          "source": "talan",
+          "note": "recorded from the 1100s; the Norse root is a probable guess"
+        },
+        {
+          "name": "Edith",
+          "meaning": "ead 'wealth, fortune' + guth 'battle'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "one of the few Old English names still common after 1066"
+        },
+        {
+          "name": "Eleanor",
+          "meaning": "possibly from Latin alia Aenor, 'the other Aenor'",
+          "origin": "Occitan",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "made popular in England by three queens, starting with Eleanor of Aquitaine"
+        },
+        {
+          "name": "Rose",
+          "meaning": "'fame' + 'kind, type', later taken as the flower",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "the Normans wrote it Roese or Rohese"
+        },
+        {
+          "name": "Petronilla",
+          "meaning": "a diminutive of the Roman name Petronius, taken in the Middle Ages as a feminine of Peter",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "said Parnel in English, recorded as Pernel in 1268"
+        },
+        {
+          "name": "Sibyl",
+          "meaning": "'prophetess'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "brought by the Normans; rarer after the Reformation"
+        },
+        {
+          "name": "Christiana",
+          "meaning": "'Christian'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded from the 1100s, and later also written Christian"
+        },
+        {
+          "name": "Constance",
+          "meaning": "'constancy'",
+          "origin": "Latin, via French",
+          "status": "attested",
+          "source": "talan",
+          "note": "usually said Custance in English"
+        },
+        {
+          "name": "Dionisia",
+          "meaning": "'of Dionysos', the feminine of Dionysius",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "the source of Denise; recorded in the 1100s"
+        },
+        {
+          "name": "Ellen",
+          "meaning": "from Helen, perhaps 'torch'",
+          "origin": "Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the usual medieval spelling of Helen; the Greek meaning is not settled"
+        },
+        {
+          "name": "Emmeline",
+          "meaning": "from the Germanic element amal, 'vigorous, brave'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "another study traces it to adal, 'noble', so the root is disputed"
+        },
+        {
+          "name": "Hawise",
+          "meaning": "hadu 'battle' + wit 'wide'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "borne by Norman and Anglo-Norman noblewomen"
+        },
+        {
+          "name": "Iseult",
+          "meaning": "uncertain; perhaps Germanic is 'ice' + hilt 'battle'",
+          "origin": "uncertain (Celtic or Germanic)",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the heroine of the Tristan stories, and fairly common in medieval England"
+        },
+        {
+          "name": "Katherine",
+          "meaning": "uncertain; long linked with Greek katharos, 'pure'",
+          "origin": "Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "common in England since the 1100s, in many spellings"
+        },
+        {
+          "name": "Lucy",
+          "meaning": "'light', from Latin lux",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded as Lucia about 1150"
+        },
+        {
+          "name": "Marion",
+          "meaning": "a French pet form of Marie (Mary)",
+          "origin": "Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded in England in the 1200s"
+        },
+        {
+          "name": "Millicent",
+          "meaning": "amals 'vigorous, brave' + swinths 'strong'",
+          "origin": "Norman French, from Gothic",
+          "status": "attested",
+          "source": "behind",
+          "note": "the Normans brought it as Melisent"
+        },
+        {
+          "name": "Muriel",
+          "meaning": "from a Celtic name related to Irish Muirgel, 'bright sea'",
+          "origin": "Breton",
+          "status": "attested",
+          "source": "behind",
+          "note": "brought by Breton settlers after the Conquest"
+        },
+        {
+          "name": "Philippa",
+          "meaning": "feminine of Philip, 'friend of horses'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Annora",
+          "meaning": "a medieval form of Honora, from Latin honor, 'honour'",
+          "origin": "Latin, via Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "Honora came to England with the Normans"
+        },
+        {
+          "name": "Aveline",
+          "meaning": "a Norman diminutive of the Germanic name Avila, from a root of unknown meaning",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "rare in England after the Middle Ages"
+        },
+        {
+          "name": "Alison",
+          "meaning": "a Norman pet form of Alice",
+          "origin": "Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in England, Scotland and France in the Middle Ages"
+        },
+        {
+          "name": "Tiffany",
+          "meaning": "from Theophania, 'appearance of God'",
+          "origin": "Greek, via French",
+          "status": "attested",
+          "source": "behind",
+          "note": "given to girls born at Epiphany, 6 January"
+        },
+        {
+          "name": "Clarice",
+          "meaning": "from Late Latin Claritia, from Clara, 'clear, bright'",
+          "origin": "Latin, via Old French",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Felicia",
+          "meaning": "'happy, lucky', the feminine of Felix",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded in 1194; in English often Felis or Phelis"
+        },
+        {
+          "name": "Scholastica",
+          "meaning": "from Latin scholasticus, 'orator, rhetorician'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "a prioress of St Helen's Bishopsgate in London in the 1260s"
+        },
+        {
+          "name": "Sabina",
+          "meaning": "'a Sabine woman'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded from the 1180s"
+        },
+        {
+          "name": "Ida",
+          "meaning": "possibly 'work, labour'",
+          "origin": "Germanic, via Norman French",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "brought by the Normans; it died out in England in the Middle Ages"
+        },
+        {
+          "name": "Helewise",
+          "meaning": "heil 'healthy, whole' + wit 'wide'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "the medieval English form of Eloise; it faded after the 1200s"
+        },
+        {
+          "name": "Basilia",
+          "meaning": "'kingly'",
+          "origin": "Greek, via Latin",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded from the 1130s"
+        },
+        {
+          "name": "Douce",
+          "meaning": "'sweet'",
+          "origin": "Old French",
+          "status": "attested",
+          "source": "talan",
+          "note": "Latinised as Dulcia; recorded in 1219"
+        },
+        {
+          "name": "Gunnora",
+          "meaning": "'war' + 'vigilant, cautious', from Old Norse Gunnvǫr",
+          "origin": "Old Norse, via Norman French",
+          "status": "attested",
+          "source": "behind",
+          "note": "often came by way of Normandy"
+        }
+      ]
+    },
+    {
+      "heading": "Medieval boy names",
+      "gender": "boy",
+      "names": [
+        {
+          "name": "William",
+          "meaning": "'will, desire' + 'helmet, protection'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "about one man in seven in the Fine Rolls of 1216–1242"
+        },
+        {
+          "name": "John",
+          "meaning": "'God is gracious'",
+          "origin": "Hebrew, via Latin",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "second in the Fine Rolls, and still rising in the later Middle Ages"
+        },
+        {
+          "name": "Richard",
+          "meaning": "'ruler' + 'strong, brave'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "third in the Fine Rolls"
+        },
+        {
+          "name": "Robert",
+          "meaning": "'bright fame'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "fourth in the Fine Rolls"
+        },
+        {
+          "name": "Henry",
+          "meaning": "'home ruler'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "usually said Harry or Herry"
+        },
+        {
+          "name": "Ralph",
+          "meaning": "'counsel' + 'wolf'",
+          "origin": "Old Norse and Norman French",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "also written Ralf, Rauf or Radulf"
+        },
+        {
+          "name": "Thomas",
+          "meaning": "'twin'",
+          "origin": "Aramaic, via Greek",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "boosted by the cult of Thomas Becket after 1170"
+        },
+        {
+          "name": "Walter",
+          "meaning": "'ruler of the army'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "eighth in the Fine Rolls"
+        },
+        {
+          "name": "Roger",
+          "meaning": "'fame' + 'spear'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "ninth in the Fine Rolls"
+        },
+        {
+          "name": "Hugh",
+          "meaning": "'mind, heart, spirit'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "finerolls",
+          "note": "tenth in the Fine Rolls; Saint Hugh of Lincoln was made a saint in 1220"
+        },
+        {
+          "name": "Geoffrey",
+          "meaning": "fridu 'peace' with a first element that is disputed",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "Geoffrey Chaucer is the best-known medieval bearer"
+        },
+        {
+          "name": "Gilbert",
+          "meaning": "'pledge' + 'bright'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in medieval England"
+        },
+        {
+          "name": "Simon",
+          "meaning": "'hearing, listening'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "popular in the Middle Ages, rarer after the Reformation"
+        },
+        {
+          "name": "Nicholas",
+          "meaning": "'victory of the people'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in England from the 1100s"
+        },
+        {
+          "name": "Peter",
+          "meaning": "'stone'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "the Normans brought it in the French form Piers"
+        },
+        {
+          "name": "Adam",
+          "meaning": "'man'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "common as an English name since the Middle Ages"
+        },
+        {
+          "name": "Stephen",
+          "meaning": "'crown, wreath'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "made popular in England by the Normans"
+        },
+        {
+          "name": "Hamo",
+          "meaning": "from Germanic haim, 'home'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "Hamo de Chigwell was Mayor of London in the 1320s"
+        },
+        {
+          "name": "Reynold",
+          "meaning": "regin 'counsel' + walt 'power'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "written Reginaldus in Latin records"
+        },
+        {
+          "name": "Baldwin",
+          "meaning": "'bold friend'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "popular in Flanders and among the Normans"
+        },
+        {
+          "name": "Bartholomew",
+          "meaning": "'son of Talmai'",
+          "origin": "Aramaic, via Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in England through the cult of the apostle"
+        },
+        {
+          "name": "Benedict",
+          "meaning": "'blessed'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "in use in England from the 1100s"
+        },
+        {
+          "name": "Fulk",
+          "meaning": "'people'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Guy",
+          "meaning": "from Germanic widu, 'wood'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "common in England until the time of Guy Fawkes (1570–1606)"
+        },
+        {
+          "name": "Herbert",
+          "meaning": "'army' + 'bright'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "replaced its Old English twin Herebeorht"
+        },
+        {
+          "name": "Humphrey",
+          "meaning": "'bear cub' + 'peace'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "used steadily through the Middle Ages"
+        },
+        {
+          "name": "Laurence",
+          "meaning": "'from Laurentum', a town in ancient Italy",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "common partly because of an early archbishop of Canterbury"
+        },
+        {
+          "name": "Martin",
+          "meaning": "from Mars, the Roman god",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "Saint Martin of Tours was a favourite medieval saint"
+        },
+        {
+          "name": "Miles",
+          "meaning": "uncertain; linked early with Latin miles, 'soldier'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the Normans' form of the Germanic name Milo"
+        },
+        {
+          "name": "Osbert",
+          "meaning": "os 'god' + beorht 'bright'",
+          "origin": "Old English and Norman",
+          "status": "attested",
+          "source": "behind",
+          "note": "an Old English name that merged with its Norman twin"
+        },
+        {
+          "name": "Philip",
+          "meaning": "'friend of horses'",
+          "origin": "Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "regularly used in medieval England"
+        },
+        {
+          "name": "Ranulf",
+          "meaning": "regin 'counsel' + wolf 'wolf'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Theobald",
+          "meaning": "'people' + 'bold'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "in everyday speech Tibald or Tebald"
+        },
+        {
+          "name": "Alan",
+          "meaning": "uncertain; perhaps Brythonic 'little rock'",
+          "origin": "Breton",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "brought by Breton settlers after the Conquest"
+        },
+        {
+          "name": "Brian",
+          "meaning": "uncertain; perhaps Celtic 'high' or 'might'",
+          "origin": "Breton and Irish",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "brought by Bretons after the Conquest, and by Norse-Gaels to the north"
+        },
+        {
+          "name": "Everard",
+          "meaning": "from Eberhard, 'wild boar' + 'brave, hardy'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Jocelin",
+          "meaning": "from the Geats, a Germanic people, with a diminutive ending",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "common until the 1300s"
+        },
+        {
+          "name": "Edmund",
+          "meaning": "ead 'wealth, fortune' + mund 'protection'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "kept alive by Saint Edmund, the martyred king of East Anglia"
+        },
+        {
+          "name": "Edward",
+          "meaning": "ead 'wealth, fortune' + weard 'guard'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "survived the Conquest thanks to Edward the Confessor"
+        },
+        {
+          "name": "Ellis",
+          "meaning": "the medieval form of Elias (Elijah), 'my God is Yahweh'",
+          "origin": "Hebrew, via Greek",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Ingram",
+          "meaning": "engil 'angel' or angil 'Angle', + hram 'raven'",
+          "origin": "Norman French, from Germanic",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the first part could be either word; it died out after the Middle Ages"
+        },
+        {
+          "name": "Osmund",
+          "meaning": "os 'god' + mund 'protection'",
+          "origin": "Old English and Norman",
+          "status": "attested",
+          "source": "behind",
+          "note": "Saint Osmund was an 11th-century Norman bishop in England"
+        },
+        {
+          "name": "Drew",
+          "meaning": "the French form of the Frankish name Drogo, of disputed meaning",
+          "origin": "Norman French",
+          "status": "uncertain",
+          "source": "behind"
+        },
+        {
+          "name": "Harvey",
+          "meaning": "hoiarn 'iron' or air 'battle', + viu 'eager, keen'",
+          "origin": "Breton",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "brought by Bretons after 1066; also spelled Hervey"
+        },
+        {
+          "name": "Gerard",
+          "meaning": "'spear' + 'brave, hardy'",
+          "origin": "Norman French, from Germanic",
+          "status": "attested",
+          "source": "behind",
+          "note": "more common in England than Gerald"
+        },
+        {
+          "name": "Jordan",
+          "meaning": "from the River Jordan, Hebrew 'flow down'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "died out after the Middle Ages"
+        },
+        {
+          "name": "Sampson",
+          "meaning": "'sun'",
+          "origin": "Hebrew",
+          "status": "attested",
+          "source": "behind",
+          "note": "introduced by the Normans and common in the Middle Ages"
+        },
+        {
+          "name": "Tristram",
+          "meaning": "the medieval English form of Tristan, probably from a Pictish name",
+          "origin": "Pictish, via French",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "the French link with triste, 'sad', is a later association"
+        },
+        {
+          "name": "Wymond",
+          "meaning": "wig 'battle' + mund 'protection'",
+          "origin": "Old English",
+          "status": "attested",
+          "source": "behind",
+          "note": "a Middle English survival of Wigmund"
+        }
+      ]
+    },
+    {
+      "heading": "Everyday pet forms",
+      "gender": "any",
+      "names": [
+        {
+          "name": "Hob",
+          "meaning": "a pet form of Robert",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Robin",
+          "meaning": "a pet form of Robert with the French ending -in",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind",
+          "note": "now a name in its own right"
+        },
+        {
+          "name": "Wat",
+          "meaning": "a pet form of Walter",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Watkin",
+          "meaning": "Wat (Walter) + the ending -kin",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "wikt-watkin",
+          "note": "survives as the surname Watkins"
+        },
+        {
+          "name": "Dick",
+          "meaning": "a pet form of Richard",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind",
+          "note": "the R-to-D change is said to come from how English people heard the Norman R"
+        },
+        {
+          "name": "Dicun",
+          "meaning": "a diminutive of Dick (Richard)",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Hodge",
+          "meaning": "a pet form of Roger",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "wikt-hodge",
+          "note": "later a stock name for a farmer"
+        },
+        {
+          "name": "Wilkin",
+          "meaning": "a diminutive of William",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind",
+          "note": "Will plus the ending -kin"
+        },
+        {
+          "name": "Jankin",
+          "meaning": "a diminutive of Jan (John)",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind",
+          "note": "Jack grew out of it"
+        },
+        {
+          "name": "Hankin",
+          "meaning": "a diminutive of Hann (John)",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Gib",
+          "meaning": "a pet form of Gilbert",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Larkin",
+          "meaning": "a diminutive of Laurence",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Malkin",
+          "meaning": "a pet form of Mary, or possibly of Maud",
+          "origin": "Middle English",
+          "status": "uncertain",
+          "source": "talan",
+          "note": "recorded in 1297; sources differ on which name it comes from"
+        },
+        {
+          "name": "Emmot",
+          "meaning": "a pet form of Emma with the French ending -ot",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded as Emmota in 1327"
+        },
+        {
+          "name": "Ibbot",
+          "meaning": "a pet form of Isabel",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded in 1379"
+        },
+        {
+          "name": "Mariot",
+          "meaning": "a pet form of Mary",
+          "origin": "Middle English",
+          "status": "attested",
+          "source": "talan",
+          "note": "recorded as Mariota in 1195"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the Normans brought",
+      "content": "<p>Within a few generations of 1066, most English families had swapped Old English names for the ones the Normans used, such as William, Robert, Richard, Alice and Matilda, and for saints' names like John, Thomas and Agnes. A few Old English names held on, usually because a royal saint kept them in use: Edward, after Edward the Confessor, and Edmund, after the martyred king of East Anglia.</p><p>The Fine Rolls of Henry III, studied by Beth Hartland, show how narrow the choice became. Between 1216 and 1242, William was the name of 14.4 per cent of the men recorded and John of 7.9 per cent, and the ten most common men's names covered 57.8 per cent of all men. Women's names were a little more varied: the top ten covered 51.8 per cent of women, and 9.44 per cent of women had a name that appears only once, against 3.38 per cent of men. The rolls mostly record people with land or legal business, so they don't show everyone, but the pattern is clear.</p>"
+    },
+    {
+      "heading": "Pet forms and everyday names",
+      "content": "<p>With so many Williams, Roberts and Johns about, people used short and pet forms in everyday life. Some cut the name down and changed the first sound (Hob for Robert, Dick for Richard, Hodge for Roger). Others added a small ending: <em>-kin</em> in Wilkin and Jankin, or the French <em>-ot</em> and <em>-in</em> in Emmot and Robin. Records were usually kept in Latin, so these forms show up most often in surnames and in later court rolls. Even so, Emmot, Ibbot and Mariot all appear in English records from the 1100s to the 1300s.</p><p>Not every story about these names holds up. Malkin is recorded in 1297, but sources disagree about whether it comes from Mary or from Maud, so we've marked it uncertain.</p>"
+    },
+    {
+      "heading": "Using a medieval name today",
+      "content": "<p>Some of these names never went away (Alice, Emma, Matilda, Hugh, Edmund). Others are almost unheard of now and would stand out: Amice ('friend'), Avice, Idonea, Basilia, Fulk and Wymond. Several have a better-known modern relative if you'd like a link without going all the way back: Mabel (from Amabel), Cecilia (Cecily), Eloise (Helewise) and Denise (Dionisia).</p><p>For a story set in the period, choose a common name and a byname rather than something grand. A village could have several Williams and Johns, and people told them apart by a job, a place or a father's name: Wat the smith, or Alice daughter of Hugh.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What were the most common names in medieval England?",
+      "answer": "In Henry III's Fine Rolls (1216–1242), the top men's names were William, John, Richard, Robert, Henry, Ralph, Thomas, Walter, Roger and Hugh. For women they were Alice, Matilda, Agnes, Margaret, Joan, Isabella, Emma, Beatrice, Mabel and Cecilia."
+    },
+    {
+      "question": "What nicknames did medieval people use?",
+      "answer": "Rhyming and shortened forms like Hob (Robert), Dick (Richard), Hodge (Roger) and Wat (Walter), and forms with little endings like Wilkin (William), Jankin (John), Emmot (Emma) and Robin (Robert). Many later became surnames, such as Wilkins and Watkins."
+    },
+    {
+      "question": "Is Tiffany really a medieval name?",
+      "answer": "Yes. It comes from Theophania, 'appearance of God', and was given to girls born at Epiphany. It died out after the Middle Ages and came back in the 20th century."
+    }
+  ],
+  "generators": [
+    "medieval",
+    "knight",
+    "last_name"
+  ],
+  "reference": [
+    "medieval-english-names",
+    "how-surnames-began",
+    "patronymic-names",
+    "occupational-surnames",
+    "old-english-names"
+  ],
+  "lists": [
+    "old-english-names",
+    "victorian-names",
+    "tudor-names"
+  ],
+  "sources": [
+    {
+      "id": "finerolls",
+      "title": "William and Alice: the most popular names in medieval England",
+      "publisher": "Medievalists.net, reporting Beth Hartland's study for the Henry III Fine Rolls Project",
+      "year": "2026",
+      "url": "https://www.medievalists.net/2026/07/william-and-alice-the-most-popular-names-in-medieval-england/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "talan",
+      "author": "Talan Gwynek (Brian M. Scott)",
+      "title": "Feminine Given Names in A Dictionary of English Surnames",
+      "publisher": "Academy of S. Gabriel",
+      "year": "1994",
+      "url": "http://www.s-gabriel.org/names/talan/reaney/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "behind",
+      "title": "Behind the Name: the etymology and history of first names",
+      "url": "https://www.behindthename.com/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "london",
+      "title": "Girls' names from medieval London (not the usual ones!) and Boys' names from medieval London",
+      "publisher": "Medievalists.net",
+      "year": "2014",
+      "url": "https://www.medievalists.net/2014/04/girls-names-medieval-london-usual-ones/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "wikt-watkin",
+      "title": "Watkin",
+      "publisher": "Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/Watkin",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "wikt-hodge",
+      "title": "Hodge",
+      "publisher": "Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/Hodge",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
