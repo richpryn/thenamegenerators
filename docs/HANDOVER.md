@@ -87,13 +87,20 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Names added** (updated 7 Dec): brand +51 words across 16 categories, company +53 two-word names, accounting_business +52 phrases and words. Epithet was tried first, but its lists are close to full (most new candidates were already there).
 - **Ideas:** `tng-ideas-2026-12-07` in HQ, waiting for Rich (chicken/hen, pet fish, bowling team, golf society, rugby/Six Nations fantasy team).
 
+### 14 Dec: Library and name lists (Rich's request)
+- **Naming Library:** how-business-names-work (modern), how-brand-names-work (construction) and stage-names (modern). This is Library phase 4. The Wii example was cut from the brand page because of its British English double meaning. Stage Names mentions J.K. Rowling twice (initials, hiding gender): Rich to say keep or cut.
+- **Name lists:** names-that-mean-water, names-that-mean-flower, horse-names, hamster-names, plus four historical lists: roman-names, ancient-greek-names (checked against the Lexicon of Greek Personal Names), medieval-names and tudor-names. The water page uses the moon motif because there's no water drawing. The pony generator isn't linked from the horse list, because it's My Little Pony-style.
+- **Fonts:** the self-hosted fonts have no Greek subset, so Greek letters fall back to a system font. It looks fine at 390px.
+- **To check:** medieval-english-names cites McClure's Nomina 28 PDF as "Nicknames and petnames…". The medieval-lists research says that PDF is "The Kinship of Jack: II" (2005). Check it and fix the citation.
+- The pages are on the branch `claude/busy-clarke-337533`, waiting for Rich to merge (HQ task `tng-merge-library-lists-2026-12-14`). The plan items are in progress: tng-library-business-names, tng-name-lists-round-2 and tng-historical-lists. Mark them published once merged. All 176 cited websites are in HQ's sources library.
+
 ### Backlog (approved by Rich; build one a week)
 - **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** ~~Valentine's Team Name Generator~~ (live 7 Dec), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
 - **Franchise and character pages:** WoW Dwarf, WoW Tauren, funny WoW names by class, FF14 Viera, Transformers-style, funny Marvel Rivals, Sims names. Write these "in the style of", with original names only.
 - **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
 - **Game extras:** Minecraft (skin, boss, build, potion, YouTube channel, modpack, map) and Elden Ring weapon and boss names.
 - **Possible trade pages:** junk removal, dog training, fence company.
-- **Naming Library phase 4:** business, brand and stage names.
+- ~~**Naming Library phase 4:** business, brand and stage names~~ (built 14 Dec, waiting to merge).
 
 ### Scheduled task
 "TNG weekly generator and refresh" (trig_01UYGpoiFjKN3RdzZbMC6C6M) runs Mondays at 07:56 London time and starts a fresh session each time (since 23 Nov; the old trigger, trig_01KF7NvrpuE69hqvVxvEBo5z, which fired into the long chat, is disabled). Each run:
