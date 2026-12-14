@@ -94,10 +94,18 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Citation fixed (14 Dec):** medieval-english-names gave McClure's Nomina 28 PDF the wrong title ("Nicknames and petnames…"). I checked the PDF: it is "The Kinship of Jack: II" (2005), and it does support the rhyming pet-form and -cock claims cited to it. Only the title was changed.
 - **Live 14 Dec** (Rich said merge; main fast-forwarded). All 11 pages return 200. The HQ plan items tng-library-business-names, tng-name-lists-round-2 and tng-historical-lists are published, and the merge task is ticked. All 176 cited websites are in HQ's sources library.
 
+### 14 Dec: weekly run
+- **New:** royal (`posts/royal-name-generator.html`, people and dnd hubs, `crown` drawing). Filters: Title (king/queen), Rank (monarch, crown prince or princess, prince or princess, noble) and Name format (of a realm, epithet, formal style such as "His Grace…, Duke of…", title and name). Every first name, realm and epithet is invented. The ban list covers real monarchs and royals, fictional royals (Disney, Tolkien, GoT, Narnia, Warcraft, the Witcher and others) and canon realms, so a regnal number never lands on a real king. No repeats with knight, epithet, villain, kingdom, Game of Thrones and ten other sibling pages. Linked from the Knight and Kingdom articles. Picked from HQ's December plan item `tng-title-generators` ('royal name generator' 2,900 a month, Keysearch via HQ, 4 Dec); that item is now in_progress.
+- **Drawings live** (Rich approved `tng-art-quickwins` on 10 Dec): cocktail-glass, sailing-boat, motorcycle-helmet, clown-face, luchador-mask, newspaper and scimitar are in MOTIFS and mapped. `docs/redesign/pending-motifs.json` is now only a record.
+- **Names added** (updated 14 Dec): barber_shop +57 (catchy and funny puns, two modern words), auto_repair_shop +54 (catchy, funny and mobile), fantasy_town +63 (across all ten town types). All checked against sibling pages.
+- **Ideas:** `tng-ideas-2026-12-14` in HQ, waiting for Rich (adventuring party, Easter team, ferret, potion, driving school). The 7 Dec ideas were approved on 10 Dec and are now in the backlog below.
+
 ### Backlog (approved by Rich; build one a week)
+- **Approved 10 Dec (`tng-ideas-2026-12-07`):** Rugby and Six Nations Fantasy Team (events; **build next week**: the 2027 Six Nations starts in early February; rugby puns only, no player names, "Six Nations" only in the copy), then Chicken and Hen (animals), Pet Fish (animals), Bowling Team (events) and Golf Society and Team (organizations).
 - **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** ~~Valentine's Team Name Generator~~ (live 7 Dec), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
+- **HQ's December plan also has:** the rest of the title generators (`tng-title-generators`) and junk removal, dog training and fence company (`tng-trade-pages-3`). Rich's months come first, so alternate them with the seasonal pages.
 - **Franchise and character pages:** WoW Dwarf, WoW Tauren, funny WoW names by class, FF14 Viera, Transformers-style, funny Marvel Rivals, Sims names. Write these "in the style of", with original names only.
-- **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
+- **Titles:** knight title, villain title, nickname, dragon epithet, ~~royal title~~ (live 14 Dec as the Royal Name Generator), jester, hero, black metal band.
 - **Game extras:** Minecraft (skin, boss, build, potion, YouTube channel, modpack, map) and Elden Ring weapon and boss names.
 - **Possible trade pages:** junk removal, dog training, fence company.
 - ~~**Naming Library phase 4:** business, brand and stage names~~ (live 14 Dec).
@@ -252,6 +260,7 @@ Serve with `python3 -m http.server 8765`, then use Playwright (preinstalled) at 
 
 ### Waiting on Rich (on Site Jobs)
 - None for the five 23 Nov drawings: Rich approved them and they are live (gingerbread-house, gritter, hamster, guinea-pig, snow-shovel).
+- None for the seven quick-win drawings either: approved 10 Dec and live 14 Dec.
 - Art for lake, swamp, dungeon, dunes and compass rose, which are still in the old line style (`tng-art-line-places`).
 - Warrior cat art (`tng-warrior-cat-art`). The page uses the black cat for now.
 
