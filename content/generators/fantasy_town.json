@@ -5,6 +5,7 @@
   "icon": "🏘️",
   "category": "places",
   "published": "2025-11-30",
+  "updated": "2026-12-14",
   "description": "Fantasy town and village names built the way real English place names are, for farming villages, fishing ports, mining towns, abbeys, market towns and more.",
   "seoKeywords": "fantasy town names, fantasy village names, town name generator, village name generator, fantasy place names, dnd town names, worldbuilding town names",
   "isPopular": true,
@@ -368,7 +369,14 @@
         "Kalewick",
         "Kaleworth",
         "Kaleley",
-        "Kalecott"
+        "Kalecott",
+        "Sheafbury",
+        "Haystoke",
+        "Oatmere",
+        "Ryecombe",
+        "Sheaveley",
+        "Tillingdene",
+        "Hayrickton"
       ],
       "coastal": [
         "Saltmouth",
@@ -639,7 +647,12 @@
         "Cockleness",
         "Cockleholm",
         "Cocklecove",
-        "Cocklecombe"
+        "Cocklecombe",
+        "Driftness",
+        "Pebbleport",
+        "Wrackmouth",
+        "Puffinholm",
+        "Ebbcombe"
       ],
       "mining": [
         "Irondale",
@@ -910,7 +923,12 @@
         "Lodeby",
         "Lodethwaite",
         "Lodedelve",
-        "Lodecombe"
+        "Lodecombe",
+        "Seamby",
+        "Shaftdale",
+        "Quarryholt",
+        "Delvingdale",
+        "Pitheadby"
       ],
       "forest": [
         "Oakwood",
@@ -1175,7 +1193,11 @@
         "Greengrove",
         "Greenthwaite",
         "Greencombe",
-        "Greenworth"
+        "Greenworth",
+        "Birchholt",
+        "Yewdell",
+        "Thicketby",
+        "Beechholt"
       ],
       "magical": [
         "Runemere",
@@ -1443,7 +1465,10 @@
         "Candlewold",
         "Candlespire",
         "Candlecombe",
-        "Candledale"
+        "Candledale",
+        "Fayholm",
+        "Sigilby",
+        "Glamourby"
       ],
       "scholarly": [
         "Abbotsminster",
@@ -1704,7 +1729,16 @@
         "Matincross",
         "Matinwick",
         "Matinfield",
-        "Matincombe"
+        "Matincombe",
+        "Chantrywick",
+        "Cloisterby",
+        "Vespersfield",
+        "Lecternbury",
+        "Canonsmere",
+        "Minsterwold",
+        "Chapelholt",
+        "Preceptorby",
+        "Novicewell"
       ],
       "trade": [
         "Marketwich",
@@ -1975,7 +2009,17 @@
         "Horseton",
         "Horsestead",
         "Horseby",
-        "Horsecross"
+        "Horsecross",
+        "Coinwick",
+        "Ledgerby",
+        "Wagonford",
+        "Bartergate",
+        "Farthingwick",
+        "Groatby",
+        "Tallyport",
+        "Bushelham",
+        "Scalesby",
+        "Chapmansford"
       ],
       "defensive": [
         "Castlebury",
@@ -2246,7 +2290,15 @@
         "Marchkeep",
         "Marchwall",
         "Marchton",
-        "Marchford"
+        "Marchford",
+        "Wardwick",
+        "Bulwarkby",
+        "Rampartham",
+        "Gatewardby",
+        "Towerstead",
+        "Bastionford",
+        "Moatby",
+        "Watchholm"
       ],
       "artisan": [
         "Potterwick",
@@ -2525,7 +2577,14 @@
         "Masonstead",
         "Masonworth",
         "Masonbury",
-        "Masoncott"
+        "Masoncott",
+        "Glazierton",
+        "Thatcherwick",
+        "Masonsfield",
+        "Dyersgate",
+        "Fletcherham",
+        "Tinkerbury",
+        "Loomford"
       ],
       "riverside": [
         "Brookford",
@@ -2787,7 +2846,12 @@
         "Pebblebeck",
         "Pebblebourne",
         "Pebblewell",
-        "Pebblewade"
+        "Pebblewade",
+        "Ottercombe",
+        "Eelwick",
+        "Lockby",
+        "Wherryford",
+        "Shallowmere"
       ]
     },
     "prefixes": [
