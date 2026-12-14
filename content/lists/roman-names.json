@@ -1,0 +1,908 @@
+{
+  "title": "Roman Names",
+  "seoTitle": "Roman Names: 101 Real Girl and Boy Names | The Name Generators",
+  "description": "Real Latin names from ancient Rome, like Julia, Aurelia, Octavia, Lucius, Marcus and Rufus, with what each name meant where it is known.",
+  "section": "heritage",
+  "published": "2026-12-14",
+  "motif": "laurel",
+  "intro": "<p>These are real names from ancient Rome: the short list of personal names men used (Gaius, Lucius, Marcus, Quintus), the family names that gave women their names (Julia, Claudia, Aurelia, Octavia), and the extra names, or cognomina, that began as nicknames (Felix, Rufus, Maximus). Many, like Julia, Felix and Octavia, are still in use.</p><p>Some Roman names have a clear meaning: Rufus is 'red-haired' and Octavius comes from 'eighth'. Many family names have no agreed origin, so their meaning is a guess or simply unknown, and we say so. We checked them against Behind the Name, the Oxford Classical Dictionary and Barbara McManus's guide to Roman names.</p>",
+  "groups": [
+    {
+      "heading": "Roman girl names",
+      "gender": "girl",
+      "names": [
+        {
+          "name": "Julia",
+          "meaning": "perhaps from Greek ioulos, 'downy-bearded'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Julius; the origin of the family name is not known for sure"
+        },
+        {
+          "name": "Claudia",
+          "meaning": "perhaps from claudus, 'lame'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Claudius, a patrician family; the link to claudus is only a guess"
+        },
+        {
+          "name": "Aurelia",
+          "meaning": "from aureus, 'golden, gilded'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Aurelius"
+        },
+        {
+          "name": "Cornelia",
+          "meaning": "perhaps from cornu, 'horn'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Cornelius; Cornelia, daughter of Scipio Africanus, was mother of the Gracchi"
+        },
+        {
+          "name": "Livia",
+          "meaning": "perhaps from liveo, 'to envy', or lividus, 'blue'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Livius; Livia Drusilla was the wife of Augustus"
+        },
+        {
+          "name": "Octavia",
+          "meaning": "from octavus, 'eighth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Octavius; Octavia was the sister of Augustus"
+        },
+        {
+          "name": "Valeria",
+          "meaning": "from valeo, 'to be strong'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Valerius"
+        },
+        {
+          "name": "Antonia",
+          "meaning": "unknown, probably Etruscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Antonius, the family of Mark Antony"
+        },
+        {
+          "name": "Flavia",
+          "meaning": "from flavus, 'yellow, golden, blond'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Flavius, the family of the emperors Vespasian, Titus and Domitian"
+        },
+        {
+          "name": "Aemilia",
+          "meaning": "from aemulus, 'rival'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Aemilius; the source of Emily"
+        },
+        {
+          "name": "Lucretia",
+          "meaning": "perhaps from lucrum, 'profit, wealth'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Lucretius; a heroine of early Roman legend"
+        },
+        {
+          "name": "Cassia",
+          "meaning": "perhaps from cassus, 'empty, vain'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Cassius"
+        },
+        {
+          "name": "Fabia",
+          "meaning": "from faba, 'bean'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Fabius"
+        },
+        {
+          "name": "Junia",
+          "meaning": "perhaps from the goddess Juno",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Junius; a Junia is greeted in Paul's letter to the Romans"
+        },
+        {
+          "name": "Marcia",
+          "meaning": "from Marcus, probably from the god Mars",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Marcius"
+        },
+        {
+          "name": "Horatia",
+          "meaning": "perhaps from hora, 'hour, time, season'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Horatius; the family name may be Etruscan"
+        },
+        {
+          "name": "Hortensia",
+          "meaning": "perhaps from hortus, 'garden'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Hortensius"
+        },
+        {
+          "name": "Paulina",
+          "meaning": "from paulus, 'small'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Paulinus, a name made from Paulus"
+        },
+        {
+          "name": "Sabina",
+          "meaning": "'a Sabine'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the Sabines were a people of central Italy"
+        },
+        {
+          "name": "Silvia",
+          "meaning": "from silva, 'wood, forest'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "in legend, Rhea Silvia was the mother of Romulus and Remus"
+        },
+        {
+          "name": "Tullia",
+          "meaning": "unknown",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Tullius; Cicero's daughter was Tullia"
+        },
+        {
+          "name": "Prisca",
+          "meaning": "from priscus, 'ancient, old'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "a Prisca is named in the New Testament letters"
+        },
+        {
+          "name": "Augusta",
+          "meaning": "'exalted, venerable'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Augustus, the title given to the first emperor"
+        },
+        {
+          "name": "Marcella",
+          "meaning": "from Marcellus, a little form of Marcus",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Marcellus"
+        },
+        {
+          "name": "Lucia",
+          "meaning": "from lux, 'light'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Lucius, the most popular praenomen"
+        },
+        {
+          "name": "Lucilla",
+          "meaning": "a little form of Lucia, from lux, 'light'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Faustina",
+          "meaning": "from faustus, 'auspicious, lucky'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Faustinus, a name made from Faustus"
+        },
+        {
+          "name": "Domitia",
+          "meaning": "probably from domitus, 'tamed'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Domitius"
+        },
+        {
+          "name": "Drusilla",
+          "meaning": "a little form of Drusus, a name of uncertain origin",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Drusus; Drusilla, wife of Felix, appears in Acts"
+        },
+        {
+          "name": "Camilla",
+          "meaning": "unknown, probably Etruscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Camillus; in Virgil's Aeneid, Camilla is a warrior maiden"
+        },
+        {
+          "name": "Caelia",
+          "meaning": "from caelum, 'heaven'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Caelius"
+        },
+        {
+          "name": "Laelia",
+          "meaning": "unknown",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Laelius"
+        },
+        {
+          "name": "Pompeia",
+          "meaning": "probably from a Sabellic word for 'five'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Pompeius, the family of Pompey the Great"
+        },
+        {
+          "name": "Terentia",
+          "meaning": "unknown",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Terentius; the source of Terence"
+        },
+        {
+          "name": "Fulvia",
+          "meaning": "from fulvus, 'yellow, tawny'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Fulvius"
+        },
+        {
+          "name": "Porcia",
+          "meaning": "from porcus, 'pig'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Porcius, the family of Cato"
+        },
+        {
+          "name": "Sulpicia",
+          "meaning": "unknown",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Sulpicius; borne by two Roman poets"
+        },
+        {
+          "name": "Calpurnia",
+          "meaning": "perhaps from calpar, 'chalice, cup'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "feminine of Calpurnius; Julius Caesar's last wife"
+        },
+        {
+          "name": "Caecilia",
+          "meaning": "from caecus, 'blind'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Caecilius; the source of Cecilia"
+        },
+        {
+          "name": "Prima",
+          "meaning": "'first'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "numbers like this told sisters apart"
+        },
+        {
+          "name": "Secunda",
+          "meaning": "'second, following'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "numbers like this told sisters apart"
+        },
+        {
+          "name": "Tertia",
+          "meaning": "'third'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "numbers like this told sisters apart"
+        },
+        {
+          "name": "Quinta",
+          "meaning": "'fifth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Quintus"
+        },
+        {
+          "name": "Maxima",
+          "meaning": "'greatest'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Maximus"
+        },
+        {
+          "name": "Severa",
+          "meaning": "'stern'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Severus"
+        },
+        {
+          "name": "Clementia",
+          "meaning": "from clemens, 'merciful, gentle'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "also the Roman personification of mercy"
+        },
+        {
+          "name": "Felicitas",
+          "meaning": "'good luck, fortune'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "also the Roman goddess of good luck"
+        },
+        {
+          "name": "Valentina",
+          "meaning": "from valens, 'strong, vigorous, healthy'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "feminine of Valentinus"
+        },
+        {
+          "name": "Serena",
+          "meaning": "from serenus, 'clear, tranquil, serene'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Victoria",
+          "meaning": "'victory'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "also the Roman goddess of victory"
+        }
+      ]
+    },
+    {
+      "heading": "Roman boy names",
+      "gender": "boy",
+      "names": [
+        {
+          "name": "Gaius",
+          "meaning": "perhaps from gaudeo, 'to rejoice'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written C.; it may be Etruscan"
+        },
+        {
+          "name": "Lucius",
+          "meaning": "from lux, 'light'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written L.; the most popular of them"
+        },
+        {
+          "name": "Marcus",
+          "meaning": "probably from the god Mars",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written M."
+        },
+        {
+          "name": "Quintus",
+          "meaning": "'fifth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written Q."
+        },
+        {
+          "name": "Titus",
+          "meaning": "unknown, perhaps Oscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written T."
+        },
+        {
+          "name": "Tiberius",
+          "meaning": "'of the Tiber', Rome's river",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written Ti."
+        },
+        {
+          "name": "Publius",
+          "meaning": "from populus, 'people, nation'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written P."
+        },
+        {
+          "name": "Gnaeus",
+          "meaning": "unknown, probably Etruscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written Cn.; perhaps linked to naevus, 'birthmark'"
+        },
+        {
+          "name": "Aulus",
+          "meaning": "perhaps 'little grandfather', or from Etruscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written A."
+        },
+        {
+          "name": "Decimus",
+          "meaning": "'tenth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written D."
+        },
+        {
+          "name": "Sextus",
+          "meaning": "'sixth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, written Sex."
+        },
+        {
+          "name": "Servius",
+          "meaning": "from servo, 'to preserve, to keep'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen"
+        },
+        {
+          "name": "Manius",
+          "meaning": "perhaps from manus, 'good'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, written M'."
+        },
+        {
+          "name": "Appius",
+          "meaning": "unknown",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "praenomen, used mostly by the Claudius family"
+        },
+        {
+          "name": "Septimus",
+          "meaning": "'seventh'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen"
+        },
+        {
+          "name": "Postumus",
+          "meaning": "'last'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "praenomen, and later a cognomen"
+        },
+        {
+          "name": "Julius",
+          "meaning": "perhaps from Greek ioulos, 'downy-bearded'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of Julius Caesar; the origin is not known for sure"
+        },
+        {
+          "name": "Claudius",
+          "meaning": "perhaps from claudus, 'lame'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "a patrician family name; the link to claudus is only a guess"
+        },
+        {
+          "name": "Aurelius",
+          "meaning": "from aureus, 'golden, gilded'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "family name of the emperor Marcus Aurelius"
+        },
+        {
+          "name": "Cornelius",
+          "meaning": "perhaps from cornu, 'horn'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of the Scipios"
+        },
+        {
+          "name": "Octavius",
+          "meaning": "from octavus, 'eighth'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the birth family name of Augustus"
+        },
+        {
+          "name": "Valerius",
+          "meaning": "from valeo, 'to be strong'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "a patrician family name"
+        },
+        {
+          "name": "Antonius",
+          "meaning": "unknown, probably Etruscan",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of Mark Antony; the source of Anthony"
+        },
+        {
+          "name": "Flavius",
+          "meaning": "from flavus, 'yellow, golden, blond'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "family name of the emperors Vespasian, Titus and Domitian"
+        },
+        {
+          "name": "Aemilius",
+          "meaning": "from aemulus, 'rival'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the source of Emil and Emily"
+        },
+        {
+          "name": "Cassius",
+          "meaning": "perhaps from cassus, 'empty, vain'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name"
+        },
+        {
+          "name": "Fabius",
+          "meaning": "from faba, 'bean'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "a patrician family name"
+        },
+        {
+          "name": "Horatius",
+          "meaning": "perhaps from hora, 'hour, time, season'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of the poet Horace; it may be Etruscan"
+        },
+        {
+          "name": "Livius",
+          "meaning": "perhaps from liveo, 'to envy', or lividus, 'blue'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of the historian Livy"
+        },
+        {
+          "name": "Marius",
+          "meaning": "from the god Mars, or from mas, 'male'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of the general Gaius Marius"
+        },
+        {
+          "name": "Junius",
+          "meaning": "perhaps from the goddess Juno",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "family name of the Bruti"
+        },
+        {
+          "name": "Felix",
+          "meaning": "'lucky, successful'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Maximus",
+          "meaning": "'greatest'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Rufus",
+          "meaning": "'red-haired'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Severus",
+          "meaning": "'stern'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Cato",
+          "meaning": "'wise'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen of Marcus Porcius Cato and his descendants"
+        },
+        {
+          "name": "Brutus",
+          "meaning": "from brutus, 'heavy, dull'",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "ocd",
+          "note": "cognomen; how the family came by it is told in legend, not record"
+        },
+        {
+          "name": "Cicero",
+          "meaning": "from cicer, 'chickpea'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "plutarch",
+          "note": "cognomen; the story of a chickpea-shaped mark on an ancestor's nose is Plutarch's"
+        },
+        {
+          "name": "Seneca",
+          "meaning": "from senectus, 'old'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen of the philosopher Seneca and his father"
+        },
+        {
+          "name": "Crispus",
+          "meaning": "'curly-haired'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Augustus",
+          "meaning": "'exalted, venerable'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "the title given to Octavian, the first emperor"
+        },
+        {
+          "name": "Marcellus",
+          "meaning": "a little form of Marcus",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Faustus",
+          "meaning": "'auspicious, lucky'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen, sometimes a praenomen"
+        },
+        {
+          "name": "Regulus",
+          "meaning": "'prince, little king'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen, from rex, 'king'"
+        },
+        {
+          "name": "Justus",
+          "meaning": "'just, lawful, upright'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind"
+        },
+        {
+          "name": "Valens",
+          "meaning": "'strong, vigorous, healthy'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen; the source of Valentine"
+        },
+        {
+          "name": "Priscus",
+          "meaning": "'ancient, old'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen"
+        },
+        {
+          "name": "Magnus",
+          "meaning": "'great'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen, as in Pompeius Magnus, Pompey the Great"
+        },
+        {
+          "name": "Caesar",
+          "meaning": "disputed; ancient writers gave several explanations",
+          "origin": "Latin",
+          "status": "uncertain",
+          "source": "ocd",
+          "note": "cognomen; one guess links it to caesaries, 'hair'"
+        },
+        {
+          "name": "Scipio",
+          "meaning": "'staff, walking stick'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen of a branch of the Cornelius family"
+        },
+        {
+          "name": "Tacitus",
+          "meaning": "'silent'",
+          "origin": "Latin",
+          "status": "attested",
+          "source": "behind",
+          "note": "cognomen of the historian Tacitus"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Roman names worked",
+      "content": "<p>A Roman citizen man of the late Republic usually had three names, the <em>tria nomina</em>: a personal name (<em>praenomen</em>) such as Marcus, a family name (<em>nomen</em>) such as Tullius, and often an extra name (<em>cognomen</em>) such as Cicero. Only about seventeen personal names were in common use, so they were written as abbreviations: C. for Gaius, L. for Lucius, M. for Marcus.</p><p>Women did not usually get a personal name of their own. A daughter took the feminine form of her father's family name, so every daughter of a Julius was Julia and every daughter of a Cornelius was Cornelia. Sisters were told apart with <em>Maior</em> ('elder') and <em>Minor</em> ('younger'), or with numbers such as Prima, Secunda and Tertia. That is why the girls' list is mostly family names ending in <em>-ia</em>, and why so many sound alike.</p>"
+    },
+    {
+      "heading": "How the names reached English",
+      "content": "<p>Most Roman names came into English through the Church. Early saints and martyrs carried them, so names such as Cecilia (from Caecilia), Paul (from Paulus), Clement (from Clemens) and Valentine (from Valens) were in use from the Middle Ages on, usually in a French or English form rather than the Latin one.</p><p>Others were revived later from history and books. Chaucer used Emelye, from Aemilia, in <em>The Knight's Tale</em>. Augusta came to Britain when George III gave it to his daughter in 1768, and Fanny Burney's novel <em>Camilla</em> (1796) made that name popular. In 19th-century England, Octavia was sometimes given to an eighth child.</p>"
+    },
+    {
+      "heading": "Choosing a Roman name today",
+      "content": "<p>The girls' names are the easiest to use, because the Latin forms (Julia, Livia, Aurelia, Octavia, Camilla) already sound like modern names. For boys, the Latin <em>-us</em> ending can feel heavy; cognomina such as Felix, Rufus, Cato and Magnus are shorter, and many family names have English descendants, such as Julian, Anthony, Terence and Emil.</p><p>Look up the meaning before you choose. A few cognomina began as blunt nicknames, and Porcius comes from the word for a pig. For a story set in Rome, remember that a girl's name came from her family, not from her parents' taste, so sisters and cousins often shared one.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What were common Roman first names?",
+      "answer": "Men used a short list of personal names: Gaius, Lucius, Marcus, Publius, Quintus, Titus, Gnaeus, Aulus, Decimus, Sextus and Tiberius were among the most common. Lucius was the most popular of all."
+    },
+    {
+      "question": "How were Roman girls named?",
+      "answer": "Usually with the feminine form of their father's family name: a daughter of the Julius family was Julia, and a daughter of the Tullius family was Tullia. Sisters were told apart with Maior ('elder') and Minor ('younger') or with numbers such as Secunda and Tertia."
+    },
+    {
+      "question": "What does Julius mean?",
+      "answer": "No one knows for sure. Julius was a family name, and one suggestion links it to the Greek ioulos, 'downy-bearded', but that is a guess. Many Roman family names are older than any record of what they meant."
+    }
+  ],
+  "generators": [
+    "roman",
+    "god",
+    "epithet"
+  ],
+  "reference": [
+    "roman-names",
+    "what-is-onomastics",
+    "patronymic-names",
+    "name-prefixes-and-suffixes"
+  ],
+  "lists": [
+    "ancient-greek-names",
+    "old-english-names",
+    "old-norse-names"
+  ],
+  "sources": [
+    {
+      "id": "behind",
+      "title": "Behind the Name: Ancient Roman names",
+      "url": "https://www.behindthename.com/names/usage/ancient-roman",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ocd",
+      "author": "Simon Hornblower, Antony Spawforth and Esther Eidinow (eds)",
+      "title": "The Oxford Classical Dictionary, 4th edition: 'names, personal, Roman'",
+      "publisher": "Oxford University Press",
+      "year": "2012"
+    },
+    {
+      "id": "salway",
+      "author": "Benet Salway",
+      "title": "What's in a Name? A Survey of Roman Onomastic Practice from c. 700 B.C. to A.D. 700",
+      "publisher": "Journal of Roman Studies 84, pp. 124–145",
+      "year": "1994"
+    },
+    {
+      "id": "vroma",
+      "author": "Barbara F. McManus",
+      "title": "Roman Nomenclature",
+      "url": "https://www.vroma.org/vromans/bmcmanus/roman_names.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "plutarch",
+      "author": "Plutarch",
+      "title": "Life of Cicero, chapter 1",
+      "publisher": "Loeb Classical Library (trans. Bernadotte Perrin)",
+      "year": "1919"
+    }
+  ]
+}

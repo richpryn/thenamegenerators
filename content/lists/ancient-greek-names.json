@@ -1,0 +1,913 @@
+{
+  "title": "Ancient Greek Names",
+  "seoTitle": "Ancient Greek Names: 100 Real Girl and Boy Names | The Name Generators",
+  "description": "Real names from ancient Greece, like Sophia, Eirene, Chloe, Alexandros and Philippos, with the Greek words each name was built from.",
+  "section": "heritage",
+  "published": "2026-12-14",
+  "motif": "lamp",
+  "intro": "<p>These are names real people had in the ancient Greek world, from Eirene and Melissa to Alexandros and Philippos, given in a close Greek spelling with the Greek form and the English name that came from it in the note: Philippos is Φίλιππος, the source of Philip. A few famous names, such as Penelope and Ariadne, are known only from myth, and we mark those clearly.</p><p>Most Greek names were built from one or two ordinary words, so we give the meaning of each part. We checked them against the Lexicon of Greek Personal Names at Oxford, which records real people's names from inscriptions, coins and papyri, and against Behind the Name.</p>",
+  "groups": [
+    {
+      "heading": "Ancient Greek girl names",
+      "gender": "girl",
+      "names": [
+        {
+          "name": "Sophia",
+          "meaning": "'wisdom'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Σοφία; recorded from perhaps the 4th century BC, mostly later"
+        },
+        {
+          "name": "Eirene",
+          "meaning": "'peace'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Εἰρήνη, the source of Irene; also the goddess of peace"
+        },
+        {
+          "name": "Theodora",
+          "meaning": "theos ('god') + doron ('gift')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Θεοδώρα; LGPN records over 120 women"
+        },
+        {
+          "name": "Chloe",
+          "meaning": "'young shoot'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Χλόη; also a title of the goddess Demeter"
+        },
+        {
+          "name": "Zoe",
+          "meaning": "'life'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ζώη; mostly from the 1st century AD on"
+        },
+        {
+          "name": "Melissa",
+          "meaning": "'bee'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Μέλισσα; recorded from the 7th or 6th century BC"
+        },
+        {
+          "name": "Daphne",
+          "meaning": "'laurel'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Δάφνη; in myth, a nymph turned into a laurel tree; as a real name, mostly Roman-era"
+        },
+        {
+          "name": "Doris",
+          "meaning": "'Dorian woman'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Δωρίς; in Homer, a sea nymph"
+        },
+        {
+          "name": "Hermione",
+          "meaning": "probably from the god Hermes",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Ἑρμιόνη; in myth, Helen's daughter, but also a common real name"
+        },
+        {
+          "name": "Phoibe",
+          "meaning": "from phoibos, 'bright, pure'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Φοίβη, the source of Phoebe; in myth, a Titan"
+        },
+        {
+          "name": "Agathe",
+          "meaning": "'good'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἀγάθη, the source of Agatha"
+        },
+        {
+          "name": "Dorothea",
+          "meaning": "doron ('gift') + theos ('god')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Δωροθέα, the source of Dorothy"
+        },
+        {
+          "name": "Eunike",
+          "meaning": "eu ('good') + nike ('victory')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Εὐνίκη, the source of Eunice"
+        },
+        {
+          "name": "Kassandra",
+          "meaning": "an unclear first part + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Κασσάνδρα; in myth, a Trojan prophetess, but real women had it too"
+        },
+        {
+          "name": "Korinna",
+          "meaning": "probably a little form of kore, 'maiden'",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Κόριννα, the source of Corinna"
+        },
+        {
+          "name": "Lydia",
+          "meaning": "'woman of Lydia'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Λυδία; Lydia was a region of Asia Minor"
+        },
+        {
+          "name": "Phyllis",
+          "meaning": "'leaf'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Φυλλίς; a favourite in pastoral poetry"
+        },
+        {
+          "name": "Helene",
+          "meaning": "no agreed meaning; 'torch' is one suggestion",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Ἑλένη, the source of Helen"
+        },
+        {
+          "name": "Iris",
+          "meaning": "'rainbow'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Ἶρις; also the goddess of the rainbow"
+        },
+        {
+          "name": "Alexandra",
+          "meaning": "alexo ('to defend') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀλεξάνδρα; feminine of Alexandros"
+        },
+        {
+          "name": "Kleopatra",
+          "meaning": "kleos ('glory') + pater ('father')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Κλεοπάτρα; a name of the Ptolemaic queens of Egypt"
+        },
+        {
+          "name": "Berenike",
+          "meaning": "phero ('to bring') + nike ('victory')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Βερενίκη, Macedonian form of Pherenike"
+        },
+        {
+          "name": "Xanthe",
+          "meaning": "from xanthos, 'yellow, fair-haired'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ξάνθη; also several minor figures in myth"
+        },
+        {
+          "name": "Kallisto",
+          "meaning": "'most beautiful'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Καλλιστώ; in myth, a nymph loved by Zeus; also a real name"
+        },
+        {
+          "name": "Arete",
+          "meaning": "'virtue'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-formation",
+          "note": "Ἀρετή; names like this seem to have begun as slave names"
+        },
+        {
+          "name": "Aspasia",
+          "meaning": "from aspasios, 'welcome'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀσπασία; the partner of Pericles"
+        },
+        {
+          "name": "Hypatia",
+          "meaning": "from hypatos, 'highest, supreme'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ὑπατία; the philosopher of Alexandria"
+        },
+        {
+          "name": "Zenobia",
+          "meaning": "Zenos ('of Zeus') + bios ('life')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ζηνοβία; the queen of Palmyra"
+        },
+        {
+          "name": "Euphemia",
+          "meaning": "eu ('good') + phemi ('to speak')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Εὐφημία; 'to use words of good omen'"
+        },
+        {
+          "name": "Eudokia",
+          "meaning": "from eudokeo, 'to be well pleased'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Εὐδοκία; common among Byzantine royalty"
+        },
+        {
+          "name": "Theodosia",
+          "meaning": "theos ('god') + dosis ('giving')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Θεοδοσία"
+        },
+        {
+          "name": "Elpis",
+          "meaning": "'hope'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἐλπίς; also the spirit of hope in myth"
+        },
+        {
+          "name": "Nike",
+          "meaning": "'victory'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Νίκη; also the goddess of victory"
+        },
+        {
+          "name": "Agape",
+          "meaning": "'love'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀγάπη; borne by early saints"
+        },
+        {
+          "name": "Pelagia",
+          "meaning": "from pelagos, 'the sea'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Πελαγία"
+        },
+        {
+          "name": "Olympias",
+          "meaning": "from Mount Olympos, home of the gods",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ὀλυμπιάς; the mother of Alexander the Great"
+        },
+        {
+          "name": "Artemisia",
+          "meaning": "from the goddess Artemis",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀρτεμισία; the builder of the Mausoleum"
+        },
+        {
+          "name": "Demetria",
+          "meaning": "from the goddess Demeter",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Δημητρία; feminine of Demetrios"
+        },
+        {
+          "name": "Euanthe",
+          "meaning": "eu ('good') + anthos ('flower')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Εὐάνθη; 'blooming, flowery'"
+        },
+        {
+          "name": "Galene",
+          "meaning": "'of calm weather'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Γαλήνη; feminine of Galenos"
+        },
+        {
+          "name": "Lysandra",
+          "meaning": "lysis ('release') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Λυσάνδρα; feminine of Lysandros"
+        },
+        {
+          "name": "Thekla",
+          "meaning": "theos ('god') + kleos ('glory')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Θέκλα, from Theokleia; a saint in an early Christian story"
+        },
+        {
+          "name": "Sappho",
+          "meaning": "perhaps from sappheiros, 'sapphire'",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "Σαπφώ; the poet of Lesbos"
+        },
+        {
+          "name": "Anastasia",
+          "meaning": "from anastasis, 'resurrection'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἀναστασία; a Christian-era name"
+        },
+        {
+          "name": "Penelope",
+          "meaning": "perhaps penelops, a kind of duck",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "behind-myth",
+          "note": "Πηνελόπη; in myth, the wife of Odysseus; no real woman is known to have had it in antiquity"
+        },
+        {
+          "name": "Ariadne",
+          "meaning": "perhaps 'most holy'",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "behind-myth",
+          "note": "Ἀριάδνη; in myth, the daughter of Minos; the name may be older than Greek"
+        },
+        {
+          "name": "Thaleia",
+          "meaning": "from thallo, 'to blossom'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Θάλεια, the source of Thalia; in myth, a Muse"
+        },
+        {
+          "name": "Kalliope",
+          "meaning": "kallos ('beauty') + ops ('voice')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Καλλιόπη; in myth, the Muse of epic poetry"
+        },
+        {
+          "name": "Ianthe",
+          "meaning": "ion ('violet') + anthos ('flower')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Ἰάνθη; in myth, an ocean nymph"
+        }
+      ]
+    },
+    {
+      "heading": "Ancient Greek boy names",
+      "gender": "boy",
+      "names": [
+        {
+          "name": "Alexandros",
+          "meaning": "alexo ('to defend') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἀλέξανδρος, the source of Alexander; LGPN records over 2,300"
+        },
+        {
+          "name": "Philippos",
+          "meaning": "philos ('lover, friend') + hippos ('horse')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Φίλιππος, the source of Philip"
+        },
+        {
+          "name": "Demetrios",
+          "meaning": "from the goddess Demeter",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-meanings",
+          "note": "Δημήτριος; one of the most common Greek names"
+        },
+        {
+          "name": "Nikolaos",
+          "meaning": "nike ('victory') + laos ('people')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Νικόλαος, the source of Nicholas"
+        },
+        {
+          "name": "Leandros",
+          "meaning": "leon ('lion') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind-myth",
+          "note": "Λέανδρος; in myth, Leander, who swam the Hellespont to reach Hero"
+        },
+        {
+          "name": "Theodoros",
+          "meaning": "theos ('god') + doron ('gift')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Θεόδωρος, the source of Theodore"
+        },
+        {
+          "name": "Timotheos",
+          "meaning": "timao ('to honour') + theos ('god')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Τιμόθεος, the source of Timothy"
+        },
+        {
+          "name": "Stephanos",
+          "meaning": "'crown'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Στέφανος, the source of Stephen"
+        },
+        {
+          "name": "Andreas",
+          "meaning": "'manly'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἀνδρέας, the source of Andrew"
+        },
+        {
+          "name": "Dionysios",
+          "meaning": "from the god Dionysos",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Διονύσιος, the source of Denis; LGPN records over 4,700"
+        },
+        {
+          "name": "Apollonios",
+          "meaning": "from the god Apollo",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-meanings",
+          "note": "Ἀπολλώνιος; one of the most common Greek names"
+        },
+        {
+          "name": "Aristoteles",
+          "meaning": "aristos ('best') + telos ('purpose')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀριστοτέλης; the philosopher Aristotle"
+        },
+        {
+          "name": "Sokrates",
+          "meaning": "sos ('whole, safe') + kratos ('power')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Σωκράτης; the philosopher Socrates"
+        },
+        {
+          "name": "Platon",
+          "meaning": "from platys, 'broad-shouldered'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Πλάτων; the philosopher Plato"
+        },
+        {
+          "name": "Perikles",
+          "meaning": "peri ('exceedingly') + kleos ('glory')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Περικλῆς; the Athenian statesman Pericles"
+        },
+        {
+          "name": "Leonidas",
+          "meaning": "leon ('lion') + -ides, 'son of'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Λεωνίδας; the Spartan king at Thermopylae"
+        },
+        {
+          "name": "Lysandros",
+          "meaning": "lysis ('release') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Λύσανδρος; the Spartan commander Lysander"
+        },
+        {
+          "name": "Nikias",
+          "meaning": "from nike, 'victory'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Νικίας; an Athenian general"
+        },
+        {
+          "name": "Nikandros",
+          "meaning": "nike ('victory') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Νίκανδρος"
+        },
+        {
+          "name": "Nikomachos",
+          "meaning": "nike ('victory') + mache ('battle')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Νικόμαχος; Aristotle's father and son"
+        },
+        {
+          "name": "Isidoros",
+          "meaning": "Isis + doron ('gift')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἰσίδωρος, the source of Isidore; Isis was an Egyptian goddess"
+        },
+        {
+          "name": "Diogenes",
+          "meaning": "Dios ('of Zeus') + genes ('born')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Διογένης; the Cynic philosopher"
+        },
+        {
+          "name": "Xenophon",
+          "meaning": "xenos ('foreign') + phone ('voice')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ξενοφῶν; the soldier and historian"
+        },
+        {
+          "name": "Kyrillos",
+          "meaning": "a little form of kyrios, 'master'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Κύριλλος, the source of Cyril"
+        },
+        {
+          "name": "Eugenios",
+          "meaning": "'well born'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Εὐγένιος, the source of Eugene"
+        },
+        {
+          "name": "Galenos",
+          "meaning": "'of calm weather'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Γαληνός, the source of Galen"
+        },
+        {
+          "name": "Iason",
+          "meaning": "no clear meaning",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Ἰάσων, the source of Jason; LGPN records over 700"
+        },
+        {
+          "name": "Hektor",
+          "meaning": "no clear meaning",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "lgpn-english",
+          "note": "Ἕκτωρ; in myth, the Trojan hero, but a dozen real men are recorded"
+        },
+        {
+          "name": "Ambrosios",
+          "meaning": "'relating to the immortals'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἀμβρόσιος, the source of Ambrose"
+        },
+        {
+          "name": "Theophilos",
+          "meaning": "theos ('god') + philos ('friend')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Θεόφιλος"
+        },
+        {
+          "name": "Kallias",
+          "meaning": "from kallos, 'beauty'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Καλλίας; an Athenian who fought at Marathon"
+        },
+        {
+          "name": "Myron",
+          "meaning": "from myron, 'sweet oil, perfume'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Μύρων; the sculptor Myron"
+        },
+        {
+          "name": "Zenon",
+          "meaning": "from the god Zeus",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ζήνων; two philosophers called Zeno"
+        },
+        {
+          "name": "Demosthenes",
+          "meaning": "demos ('the people') + sthenos ('strength')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Δημοσθένης; the Athenian orator"
+        },
+        {
+          "name": "Pythagoras",
+          "meaning": "Pythios, a title of Apollo + agora ('assembly')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Πυθαγόρας"
+        },
+        {
+          "name": "Archimedes",
+          "meaning": "archos ('master') + medea ('plans')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀρχιμήδης; the mathematician"
+        },
+        {
+          "name": "Alexis",
+          "meaning": "from alexo, 'to defend, to help'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Ἄλεξις; a short form of Alexandros"
+        },
+        {
+          "name": "Leon",
+          "meaning": "'lion'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Λέων"
+        },
+        {
+          "name": "Solon",
+          "meaning": "perhaps from solos, 'lump of iron'",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "Σόλων; the Athenian lawgiver"
+        },
+        {
+          "name": "Thales",
+          "meaning": "from thallo, 'to blossom'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Θαλῆς; the philosopher of Miletus"
+        },
+        {
+          "name": "Philemon",
+          "meaning": "'affectionate'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Φιλήμων; from philema, 'kiss'"
+        },
+        {
+          "name": "Hermogenes",
+          "meaning": "Hermes + genes ('born')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἑρμογένης"
+        },
+        {
+          "name": "Kleitos",
+          "meaning": "'splendid, famous'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Κλεῖτος; a general of Alexander the Great"
+        },
+        {
+          "name": "Straton",
+          "meaning": "from stratos, 'army'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Στράτων"
+        },
+        {
+          "name": "Thrasyboulos",
+          "meaning": "thrasys ('bold') + boule ('counsel')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Θρασύβουλος; an Athenian general"
+        },
+        {
+          "name": "Menandros",
+          "meaning": "meno ('to stay') or menos ('strength') + aner ('man')",
+          "origin": "Ancient Greek",
+          "status": "uncertain",
+          "source": "behind",
+          "note": "Μένανδρος; the playwright Menander; the first part could be either word"
+        },
+        {
+          "name": "Miltiades",
+          "meaning": "miltos ('red earth') + -ides, 'son of'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Μιλτιάδης; the general at Marathon"
+        },
+        {
+          "name": "Aristeides",
+          "meaning": "aristos ('best') + -ides, 'son of'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Ἀριστείδης, the source of Aristides"
+        },
+        {
+          "name": "Kosmas",
+          "meaning": "from kosmos, 'order'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Κοσμᾶς, the source of Cosmo"
+        },
+        {
+          "name": "Damianos",
+          "meaning": "from dam-, 'to tame'",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "lgpn-english",
+          "note": "Δαμιανός, the source of Damian"
+        },
+        {
+          "name": "Melanthios",
+          "meaning": "melas ('dark') + anthos ('flower')",
+          "origin": "Ancient Greek",
+          "status": "attested",
+          "source": "behind",
+          "note": "Μελάνθιος"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "One name and a father's name",
+      "content": "<p>An ancient Greek had one name only. To tell people apart, the father's name was added: <em>Alexandros Philippou</em>, 'Alexandros son of Philippos'. Away from home a person might add their city, and in Athens a citizen also gave his deme, or district. The first son was traditionally named after his father's father, so the same names come back down a family for generations.</p><p>Names were either a single word, such as Leon ('lion') or Melissa ('bee'), or two words joined, such as Nikolaos, <em>nike</em> + <em>laos</em>, 'victory' + 'people'. Many honour a god: Demetrios from Demeter, Apollonios from Apollo, Dionysios from Dionysos, and Theodoros, 'god' + 'gift'. Some combinations, such as Xenippos, 'stranger' + 'horse', make little sense as a phrase, so the meaning is a list of parts rather than a description of the child.</p>"
+    },
+    {
+      "heading": "How Greek names reached English",
+      "content": "<p>There is no straight line from ancient Greece to English names. Most came through Christianity: names carried by saints, martyrs and people in the New Testament, such as Stephen, Philip, Timothy, Agatha and Dorothy, were passed on through their cults, often in a Latin spelling first.</p><p>Others came from books. Corinna was the name of a woman in Ovid's poems, and Phyllis was a favourite of pastoral poetry. Penelope comes from Homer's <em>Odyssey</em>, even though no real woman in antiquity is known to have had it. Some familiar names arrived late: Sophia in the 17th century, Zoe in the 19th, Irene around 1880 and Daphne in the early 20th.</p>"
+    },
+    {
+      "heading": "Choosing a Greek name today",
+      "content": "<p>Many of these names have two spellings: a Greek one with <em>k</em> and <em>-os</em> (Kleopatra, Alexandros) and the Latin one English mostly uses (Cleopatra, Alexander). For a baby, the English or Latin form is usually easiest to spell; for a story set in ancient Greece, the Greek forms in this list look right on the page.</p><p>If you want a name real people had, check the note: names marked as myth (Penelope, Ariadne, Kalliope) belong to stories. Eirene, Melissa, Doris and Hermione appear in myth too, but they are also well recorded for real women.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Sophia an ancient Greek name?",
+      "answer": "Yes, though it was not common in early Greece. Sophia means 'wisdom', and the Lexicon of Greek Personal Names records 26 women with it, the earliest perhaps from the 4th century BC and most of them later. It came into English use in the 17th century."
+    },
+    {
+      "question": "What were common ancient Greek names?",
+      "answer": "Names honouring gods were the most common of all, such as Apollonios, Dionysios and Demetrios. Alexandros, Philippos, Theodoros and Nikolaos were also widespread, and Eirene and Theodora were common for women."
+    },
+    {
+      "question": "Did ancient Greeks have surnames?",
+      "answer": "No. A Greek had one name, and added the father's name to be clear: Alexandros son of Philippos. Abroad they might add their city, such as 'Athenian'."
+    }
+  ],
+  "generators": [
+    "ancient_greek",
+    "god",
+    "nymph"
+  ],
+  "reference": [
+    "patronymic-names",
+    "name-prefixes-and-suffixes",
+    "what-is-onomastics",
+    "roman-names"
+  ],
+  "lists": [
+    "roman-names",
+    "old-english-names",
+    "old-norse-names"
+  ],
+  "sources": [
+    {
+      "id": "lgpn-english",
+      "author": "Lexicon of Greek Personal Names",
+      "title": "Greek names in English",
+      "publisher": "University of Oxford",
+      "url": "https://www.lgpn.ox.ac.uk/greek-names-english",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lgpn-practices",
+      "author": "Lexicon of Greek Personal Names",
+      "title": "Naming practices",
+      "publisher": "University of Oxford",
+      "url": "https://www.lgpn.ox.ac.uk/naming-practices",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lgpn-formation",
+      "author": "Lexicon of Greek Personal Names",
+      "title": "The formation of names",
+      "publisher": "University of Oxford",
+      "url": "https://www.lgpn.ox.ac.uk/formation-names",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lgpn-meanings",
+      "author": "Lexicon of Greek Personal Names",
+      "title": "The 'meanings' of names",
+      "publisher": "University of Oxford",
+      "url": "https://www.lgpn.ox.ac.uk/meanings-names",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "behind",
+      "title": "Behind the Name: Ancient Greek names",
+      "url": "https://www.behindthename.com/names/usage/ancient-greek",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "behind-myth",
+      "title": "Behind the Name: Greek mythology names",
+      "url": "https://www.behindthename.com/names/usage/greek-mythology",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
