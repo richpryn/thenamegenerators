@@ -92,7 +92,7 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Name lists:** names-that-mean-water, names-that-mean-flower, horse-names, hamster-names, plus four historical lists: roman-names, ancient-greek-names (checked against the Lexicon of Greek Personal Names), medieval-names and tudor-names. The water page uses the moon motif because there's no water drawing. The pony generator isn't linked from the horse list, because it's My Little Pony-style.
 - **Fonts:** the self-hosted fonts have no Greek subset, so Greek letters fall back to a system font. It looks fine at 390px.
 - **To check:** medieval-english-names cites McClure's Nomina 28 PDF as "Nicknames and petnames…". The medieval-lists research says that PDF is "The Kinship of Jack: II" (2005). Check it and fix the citation.
-- The pages are on the branch `claude/busy-clarke-337533`, waiting for Rich to merge (HQ task `tng-merge-library-lists-2026-12-14`). The plan items are in progress: tng-library-business-names, tng-name-lists-round-2 and tng-historical-lists. Mark them published once merged. All 176 cited websites are in HQ's sources library.
+- **Live 14 Dec** (Rich said merge; main fast-forwarded). All 11 pages return 200. The HQ plan items tng-library-business-names, tng-name-lists-round-2 and tng-historical-lists are published, and the merge task is ticked. All 176 cited websites are in HQ's sources library.
 
 ### Backlog (approved by Rich; build one a week)
 - **Approved 30 Nov (`tng-ideas-2026-11-30`), build these first, in this order:** ~~Valentine's Team Name Generator~~ (live 7 Dec), Rabbit and Bunny, Bird and Budgie, Snake and Reptile (snake, lizard, gecko, tortoise) for the animals hub, and Window Cleaning Business (biz_services, checkName).
@@ -100,7 +100,7 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Titles:** knight title, villain title, nickname, dragon epithet, royal title, jester, hero, black metal band.
 - **Game extras:** Minecraft (skin, boss, build, potion, YouTube channel, modpack, map) and Elden Ring weapon and boss names.
 - **Possible trade pages:** junk removal, dog training, fence company.
-- ~~**Naming Library phase 4:** business, brand and stage names~~ (built 14 Dec, waiting to merge).
+- ~~**Naming Library phase 4:** business, brand and stage names~~ (live 14 Dec).
 
 ### Scheduled task
 "TNG weekly generator and refresh" (trig_01UYGpoiFjKN3RdzZbMC6C6M) runs Mondays at 07:56 London time and starts a fresh session each time (since 23 Nov; the old trigger, trig_01KF7NvrpuE69hqvVxvEBo5z, which fired into the long chat, is disabled). Each run:
