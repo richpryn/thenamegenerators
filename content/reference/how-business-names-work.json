@@ -1,0 +1,424 @@
+{
+  "title": "How Business Names Work",
+  "term": "Business name",
+  "definition": "The name a company, shop or trader uses in business. It may be a registered company name, a trading name, a trade mark, or all three.",
+  "section": "modern",
+  "description": "The main types of business name, the trade-mark scale from generic to fanciful, UK naming rules, and where Tesco, LEGO, IKEA and Kodak got their names.",
+  "seoTitle": "How Business Names Work: Types, Rules and Origins",
+  "published": "2026-12-14",
+  "motif": "quill",
+  "atAGlance": "<p>Most business names are built in one of a few ways: from a founder (Boots), a place (Nokia), initials (IBM), a blend of words (Microsoft), a real word used in an unexpected way (Apple) or an invented word (Kodak). Trade-mark law ranks names from generic to fanciful: the less a name describes the product, the easier it is to protect. In the UK, registering a company name at Companies House does not give you trade-mark rights.</p>",
+  "facts": [
+    {
+      "label": "Trade-mark scale",
+      "value": "Generic, descriptive, suggestive, arbitrary, fanciful"
+    },
+    {
+      "label": "UK company endings",
+      "value": "Most private companies must end in Limited or Ltd"
+    },
+    {
+      "label": "Needs permission",
+      "value": "Sensitive words such as Royal, British, Bank and Charity"
+    },
+    {
+      "label": "Company name vs trade mark",
+      "value": "Registering at Companies House gives no trade-mark rights"
+    }
+  ],
+  "examplesHeading": "Where well-known business names came from",
+  "examples": [
+    {
+      "name": "Boots",
+      "language": "English surname",
+      "meaning": "From the Boot family. John Boot opened a herbalist's shop in Nottingham in 1849; it traded as M & J Boot before becoming Boot & Company.",
+      "status": "attested",
+      "source": "boots"
+    },
+    {
+      "name": "Marks & Spencer",
+      "language": "English surnames",
+      "meaning": "The two founders: Michael Marks, who began with a market stall in Leeds in 1884, and Tom Spencer, who joined him in 1894.",
+      "status": "attested",
+      "source": "ms-archive"
+    },
+    {
+      "name": "Adidas",
+      "language": "German",
+      "meaning": "Built from the founder's name, Adi Dassler, when he registered his firm in 1949.",
+      "status": "attested",
+      "source": "history-adidas"
+    },
+    {
+      "name": "Tesco",
+      "language": "English blend of initials",
+      "meaning": "T. E. S. from the tea supplier Thomas Edward Stockwell, plus Co from Jack Cohen. First used on tea, in 1924.",
+      "status": "attested",
+      "source": "hackney-cohen"
+    },
+    {
+      "name": "Haribo",
+      "language": "German",
+      "meaning": "HAns RIegel BOnn: the founder's name and his home city, 1920.",
+      "status": "attested",
+      "source": "haribo"
+    },
+    {
+      "name": "IKEA",
+      "language": "Swedish initials",
+      "meaning": "Ingvar Kamprad, Elmtaryd (his family's farm) and Agunnaryd (the nearby village), 1943.",
+      "status": "attested",
+      "source": "ikea"
+    },
+    {
+      "name": "Aldi",
+      "language": "German",
+      "meaning": "A shortening of Albrecht Diskont ('Albrecht discount'), the family name plus the German word for discount. In use from 1962.",
+      "status": "attested",
+      "source": "tt-aldi"
+    },
+    {
+      "name": "IBM",
+      "language": "English initialism",
+      "meaning": "International Business Machines, the name chosen in 1924 to replace Computing-Tabulating-Recording Company.",
+      "status": "attested",
+      "source": "ibm"
+    },
+    {
+      "name": "BP",
+      "language": "English initialism",
+      "meaning": "British Petroleum. The brand began with a German firm selling in Britain and passed to Anglo-Persian during the First World War.",
+      "status": "attested",
+      "source": "bp-early"
+    },
+    {
+      "name": "Nokia",
+      "language": "Finnish place name",
+      "meaning": "The company took the name of the place where Fredrik Idestam built his second pulp mill in 1868.",
+      "status": "attested",
+      "source": "smg-nokia"
+    },
+    {
+      "name": "LEGO",
+      "language": "Danish leg godt",
+      "meaning": "From leg godt, 'play well'. Chosen in 1936. The Latin meaning 'I gather' was a happy accident.",
+      "status": "attested",
+      "source": "lego"
+    },
+    {
+      "name": "Microsoft",
+      "language": "English blend",
+      "meaning": "Microcomputer + software. It began in 1975 as Micro-Soft, with a hyphen.",
+      "status": "attested",
+      "source": "spokesman-microsoft"
+    },
+    {
+      "name": "Vodafone",
+      "language": "English blend",
+      "meaning": "Voice + data + phone, with 'phone' respelled 'fone'. Unveiled in 1984.",
+      "status": "attested",
+      "source": "vodafone"
+    },
+    {
+      "name": "Kodak",
+      "language": "Invented",
+      "meaning": "A made-up word with no meaning. George Eastman liked the letter K and wanted it at both ends.",
+      "status": "attested",
+      "source": "lindahall-kodak"
+    },
+    {
+      "name": "Häagen-Dazs",
+      "language": "Invented, meant to sound Danish",
+      "meaning": "Meaningless. Danish has no 'ä', and the name has no translation.",
+      "status": "attested",
+      "source": "mf-haagen"
+    },
+    {
+      "name": "Pepsi",
+      "language": "Invented",
+      "meaning": "Accounts differ: the drink was linked to pepsin, a digestive enzyme, and to the word dyspepsia ('indigestion').",
+      "status": "uncertain",
+      "source": "mf-pepsi"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Seven ways to name a business",
+      "content": "<p>Most business names fall into a handful of types. The lines between them are not sharp, and a name can belong to more than one.</p><ul><li><strong>Descriptive:</strong> says what the business does, such as Reliable Builders. Easy to understand, hard to protect.<sup><a href=\"#src-4\">[4]</a></sup></li><li><strong>Founder or family names:</strong> Boots, Marks & Spencer.</li><li><strong>Place names:</strong> Nokia, named after a Finnish mill town.</li><li><strong>Initials and acronyms:</strong> IBM, BP, IKEA.</li><li><strong>Blends:</strong> parts of words joined together, as in Microsoft, Vodafone and Haribo.</li><li><strong>Real words used in an unexpected way:</strong> Apple for computers.<sup><a href=\"#src-6\">[6]</a></sup></li><li><strong>Invented words:</strong> Kodak, Häagen-Dazs.</li></ul><p>Trade-mark law sorts names in a similar way, but by a different test: how well the name points to one business rather than describing a product.</p>"
+    },
+    {
+      "heading": "The trade-mark spectrum: from generic to fanciful",
+      "content": "<p>Lawyers often place names on a scale known as the spectrum of distinctiveness. It was set out by the American judge Henry Friendly in the 1976 case <em>Abercrombie & Fitch Co. v. Hunting World</em>.<sup><a href=\"#src-7\">[7]</a></sup><sup><a href=\"#src-8\">[8]</a></sup></p><p>From weakest to strongest:</p><ul><li><strong>Generic:</strong> the ordinary name for the thing, such as 'bicycle' for bicycles. It can never be a trade mark.</li><li><strong>Descriptive:</strong> describes the product, such as 'creamy' for yoghurt. Protected only after long use teaches the public to link it to one firm.</li><li><strong>Suggestive:</strong> hints at a quality without saying it outright. The US office gives Coppertone for sun-tan products.</li><li><strong>Arbitrary:</strong> a real word with no link to the product, such as Apple for computers.</li><li><strong>Fanciful:</strong> an invented word, such as Exxon or Pepsi.</li></ul><sup><a href=\"#src-6\">[6]</a></sup><p>The further along the scale a name sits, the easier it is to protect. The boundary that matters most is where suggestion ends and description begins.<sup><a href=\"#src-7\">[7]</a></sup><sup><a href=\"#src-8\">[8]</a></sup> Even a strong mark can lose its protection if people start using it as the everyday word for the product, as happened with aspirin and cellophane in the United States.<sup><a href=\"#src-7\">[7]</a></sup></p><p>The spectrum comes from American law, but UK practice runs on the same idea. The UK Intellectual Property Office refuses trade marks that are descriptive or not distinctive, and gives Reliable Builders and Cheap Car Insurance Company as company names that would fail.<sup><a href=\"#src-4\">[4]</a></sup></p>"
+    },
+    {
+      "heading": "Founders, families and places",
+      "content": "<p>The oldest habit is to name a business after the person who runs it. Boots began as John Boot's herbalist's shop in Nottingham in 1849, and traded as M & J Boot before becoming Boot & Company in 1883.<sup><a href=\"#src-9\">[9]</a></sup> Marks & Spencer joins two surnames: Michael Marks opened a penny stall in Leeds Kirkgate Market in 1884, and Tom Spencer became his partner in 1894.<sup><a href=\"#src-10\">[10]</a></sup></p><p>Founders' names are often clipped and joined. Adi Dassler built Adidas from his own name in 1949, while his brother Rudolf first registered his rival firm as Ruda before renaming it Puma.<sup><a href=\"#src-11\">[11]</a></sup> Haribo is HAns RIegel BOnn: the founder's name and his home city, from 1920.<sup><a href=\"#src-14\">[14]</a></sup> IKEA mixes initials and places: Ingvar Kamprad, plus Elmtaryd, the farm where he grew up, and Agunnaryd, the nearby village.<sup><a href=\"#src-15\">[15]</a></sup></p><p>Tesco is a founder's name shared with a supplier. In 1924 Jack Cohen relabelled a batch of tea he had bought from Thomas Edward Stockwell, using TES from the supplier and CO from his own surname.<sup><a href=\"#src-12\">[12]</a></sup><sup><a href=\"#src-13\">[13]</a></sup> Aldi shortens Albrecht Diskont, 'Albrecht discount', the family name plus the German word for discount. The short form was in use from 1962.<sup><a href=\"#src-16\">[16]</a></sup><sup><a href=\"#src-17\">[17]</a></sup></p><p>Place names work the same way. Fredrik Idestam started a pulp mill in Finland in 1865, built a second mill at Nokia in 1868, and called the company Nokia Ab in 1871.<sup><a href=\"#src-21\">[21]</a></sup></p>"
+    },
+    {
+      "heading": "Initials, blends and invented words",
+      "content": "<p>Long names tend to shrink. The Computing-Tabulating-Recording Company became International Business Machines in 1924, and is now simply IBM.<sup><a href=\"#src-18\">[18]</a></sup> The British Petroleum brand was first created by a German firm to sell its products in Britain; it passed to the Anglo-Persian Oil Company during the First World War, which took the name British Petroleum Company in 1954 and later became BP plc.<sup><a href=\"#src-19\">[19]</a></sup><sup><a href=\"#src-20\">[20]</a></sup></p><p>Blends take parts of words and fuse them. Microsoft began in 1975 as Micro-Soft, from microcomputer and software, and dropped the hyphen later.<sup><a href=\"#src-23\">[23]</a></sup><sup><a href=\"#src-24\">[24]</a></sup> Vodafone, unveiled in 1984, comes from voice, data and phone. The advertising agency's idea of spelling phone with an f was at first turned down by the chief executive, who later gave in.<sup><a href=\"#src-25\">[25]</a></sup> LEGO joins the Danish words <em>leg godt</em>, 'play well'. Ole Kirk Kristiansen chose it in 1936 over another idea, LEGIO. He later found that <em>lego</em> can mean 'I gather' in Latin, but that was pure chance: his first toys were not building bricks.<sup><a href=\"#src-22\">[22]</a></sup></p><p>Invented names mean nothing at first, which makes them easy to protect. George Eastman made up Kodak because he liked the letter K, which he found strong and firm, and wanted it at both ends of the word.<sup><a href=\"#src-26\">[26]</a></sup><sup><a href=\"#src-27\">[27]</a></sup> Reuben Mattus invented Häagen-Dazs for the ice cream he and his wife Rose started in 1959. He wanted a foreign-sounding name, and chose a Danish feel partly to honour Denmark's help to Jews in the Second World War. The name means nothing in Danish, which does not even use the letter ä.<sup><a href=\"#src-28\">[28]</a></sup></p><p>Pepsi is harder to pin down. Caleb Bradham's 'Brad's Drink' became Pepsi-Cola in 1898. The name is usually linked to pepsin, a digestive enzyme, and the drink was sold as an aid to digestion; other accounts point to the word dyspepsia, 'indigestion'. Whether pepsin was ever in the drink is itself disputed.<sup><a href=\"#src-29\">[29]</a></sup><sup><a href=\"#src-30\">[30]</a></sup></p>"
+    },
+    {
+      "heading": "Naming a business in the UK: the rules",
+      "content": "<p>A private limited company's name must usually end in Limited or Ltd (or the Welsh forms, for a company registered in Wales). It cannot be offensive.<sup><a href=\"#src-1\">[1]</a></sup></p><p>It cannot be the 'same as' a name already on the register. Companies House treats names as the same if they differ only by punctuation, special characters, words that look or mean alike, or common additions such as UK: its own example is that Hands UK Ltd and Hand's Ltd both count as Hands Ltd. You can only use such a name with the other company's written consent, or if both are in the same group. A name that is 'too like' an older one may have to change if someone complains.<sup><a href=\"#src-1\">[1]</a></sup></p><p>Some words need permission first. These 'sensitive' words include Royal, British, Bank and Charity, and anything that suggests a link with government. Most need a letter of non-objection from the right body, such as the Financial Conduct Authority for Bank or a charity regulator for Charity. British at the start of a name is normally only allowed if the business is pre-eminent in its field.<sup><a href=\"#src-2\">[2]</a></sup><sup><a href=\"#src-1\">[1]</a></sup></p><p>Sole traders can trade under their own name or choose another. The name must not include Limited, Ltd, LLP or plc, must not be offensive, and should not be too close to an existing trade mark. Your own name must still appear on invoices and letters.<sup><a href=\"#src-3\">[3]</a></sup></p><p>Registering a company name is not the same as owning it. It stops another company registering the same name, but it does not give trade-mark rights or stop someone trading under it. Company names are handled by Companies House; trade marks by the Intellectual Property Office.<sup><a href=\"#src-4\">[4]</a></sup><sup><a href=\"#src-5\">[5]</a></sup></p>"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are the main types of business name?",
+      "answer": "Descriptive names, founder or family names (Boots), place names (Nokia), initials (IBM, BP), blends of words (Microsoft, Vodafone), real words used in an unexpected way (Apple for computers) and invented words (Kodak). Trade-mark law ranks them from generic and descriptive, which are hard to protect, to arbitrary and fanciful, which are the easiest."
+    },
+    {
+      "question": "Can I use my own name as a business name?",
+      "answer": "Yes. In the UK a sole trader can trade under their own name or choose another, and many big firms, such as Boots and Marks & Spencer, are named after their founders. A limited company can also use your name, as long as it is not the same as, or too like, a company already registered."
+    },
+    {
+      "question": "Does registering a company name protect it?",
+      "answer": "Only a little. Registering at Companies House stops another company registering the same name, but it gives no trade-mark rights and does not stop others trading under it. To protect a name as a brand you need a trade mark from the Intellectual Property Office, and descriptive names are hard to register."
+    }
+  ],
+  "related": [
+    "how-brand-names-work",
+    "name-prefixes-and-suffixes",
+    "what-is-onomastics",
+    "how-surnames-began",
+    "occupational-surnames",
+    "stage-names"
+  ],
+  "generators": [
+    "business",
+    "company",
+    "brand",
+    "tech_company"
+  ],
+  "sources": [
+    {
+      "id": "govuk-name",
+      "title": "Set up a private limited company: Choose a company name",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/limited-company-formation/choose-company-name",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "govuk-sensitive",
+      "title": "Annex A: Sensitive words and expressions that require prior approval to use in a company or business name",
+      "publisher": "Companies House, GOV.UK",
+      "url": "https://www.gov.uk/government/publications/incorporation-and-names/annex-a-sensitive-words-and-expressions-or-words-that-could-imply-a-connection-with-government",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "govuk-soletrader",
+      "title": "Become a sole trader: Choose your business name",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/become-sole-trader/choose-your-business-name",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "govuk-unacceptable",
+      "title": "Unacceptable trade marks",
+      "publisher": "Intellectual Property Office, GOV.UK",
+      "url": "https://www.gov.uk/guidance/unacceptable-trade-marks",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ch-blog",
+      "author": "Gary Townley",
+      "title": "Choosing a company name, trading name or trade mark",
+      "publisher": "Companies House blog",
+      "year": "2019",
+      "url": "https://companieshouse.blog.gov.uk/2019/02/12/choosing-a-company-name-trading-name-or-trade-mark",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "uspto",
+      "title": "Strong trademarks",
+      "publisher": "United States Patent and Trademark Office",
+      "url": "https://www.uspto.gov/trademarks/basics/strong-trademarks",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "openstax",
+      "title": "The Spectrum of Distinctiveness, in Introduction to Intellectual Property",
+      "publisher": "OpenStax (via LibreTexts)",
+      "url": "https://biz.libretexts.org/Bookshelves/Civil_Law/Introduction_to_Intellectual_Property_(OpenStax)/04%3A_Trademark_Basics/4.06%3A_The_Spectrum_of_Distinctiveness",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "cornell",
+      "title": "Abercrombie classification",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "url": "https://www.law.cornell.edu/wex/abercrombie_classification",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "boots",
+      "title": "Boots Heritage",
+      "publisher": "Boots UK",
+      "url": "https://www.boots-uk.com/about-boots-uk/company-information/boots-heritage/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ms-archive",
+      "title": "The M&S Story Timeline",
+      "publisher": "M&S Archive",
+      "url": "https://archive.marksandspencer.com/timeline/the-ms-story/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "history-adidas",
+      "author": "Julia Carpenter",
+      "title": "The Adidas and Puma rivalry: how two brothers split",
+      "publisher": "History.com",
+      "year": "2026",
+      "url": "https://www.history.com/articles/adidas-puma-rivalry-dassler",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "hackney-cohen",
+      "title": "Jack Cohen",
+      "publisher": "Hackney Museum collection",
+      "url": "https://museum-collection.hackney.gov.uk/names/AUTH894",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "graces-tesco",
+      "title": "Tesco",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://www.gracesguide.co.uk/Tesco",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "haribo",
+      "title": "100 years of HARIBO: from a small kitchen to a global market leader",
+      "publisher": "HARIBO",
+      "url": "https://www.haribo.com/en/about-us/history",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ikea",
+      "title": "The IKEA Concept",
+      "publisher": "IKEA UK",
+      "url": "https://www.ikea.com/gb/en/this-is-ikea/the-ikea-concept",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "tt-aldi",
+      "author": "Michelle Welsch",
+      "title": "The Actual Meaning Behind The 'Aldi' Name",
+      "publisher": "Tasting Table",
+      "year": "2025",
+      "url": "https://www.tastingtable.com/2009912/aldi-name-meaning/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "fr-aldi",
+      "author": "Ilene V. Smith",
+      "title": "Here's What 'Aldi' Actually Means",
+      "publisher": "Food Republic",
+      "year": "2025",
+      "url": "https://www.foodrepublic.com/1961514/what-aldi-name-means/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ibm",
+      "title": "The origins of IBM",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "bp-early",
+      "title": "bp's history: early history",
+      "publisher": "bp",
+      "url": "https://www.bp.com/en/global/corporate/who-we-are/our-history/early-history.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "bp-postwar",
+      "title": "bp's history: post-war",
+      "publisher": "bp",
+      "url": "https://www.bp.com/en/global/corporate/who-we-are/our-history/post-war.html",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "smg-nokia",
+      "title": "Nokia AB",
+      "publisher": "Science Museum Group Collection",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37675/nokia-ab",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lego",
+      "title": "A 90 year history of the LEGO® name",
+      "publisher": "The LEGO Group",
+      "year": "2026",
+      "url": "https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lab-microsoft",
+      "title": "Microsoft Corporation, in Leading American Businesses",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/reference/trade-magazines/microsoft-corporation",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "spokesman-microsoft",
+      "author": "Charles Apple",
+      "title": "The birth of Microsoft",
+      "publisher": "The Spokesman-Review",
+      "year": "2025",
+      "url": "https://www.spokesman.com/further-review/the-birth-of-microsoft",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "vodafone",
+      "title": "30th Anniversary of the Vodafone name",
+      "publisher": "Vodafone Group",
+      "year": "2014",
+      "url": "https://www.vodafone.com/news/newsroom/corporate-and-financial/30th-anniversary",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lindahall-kodak",
+      "author": "William B. Ashworth, Jr.",
+      "title": "George Eastman: Scientist of the Day",
+      "publisher": "Linda Hall Library",
+      "year": "2024",
+      "url": "https://lindahall.org/about/news/scientist-of-the-day/george-eastman",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "lab-kodak",
+      "title": "Eastman Kodak Company, in Leading American Businesses",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/reference/trade-magazines/eastman-kodak-company",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "mf-haagen",
+      "author": "Jeff Wells",
+      "title": "Häagen-Dazs Sounds Fancy, But What Does It Really Mean?",
+      "publisher": "Mental Floss",
+      "year": "2016",
+      "url": "https://www.mentalfloss.com/food/ice-cream/haagen-dazs-sounds-fancy-what-does-it-really-mean",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "ncdncr-pepsi",
+      "title": "'Brad's Drink' Becomes Pepsi-Cola, 1898",
+      "publisher": "North Carolina Department of Natural and Cultural Resources",
+      "url": "https://www.dncr.nc.gov/blog/2014/08/28/brads-drink-becomes-pepsi-cola-1898",
+      "accessed": "2026-12-14"
+    },
+    {
+      "id": "mf-pepsi",
+      "author": "Ellen Gutoskey",
+      "title": "Pop Star: How Pepsi Got Its Name",
+      "publisher": "Mental Floss",
+      "year": "2024",
+      "url": "https://www.mentalfloss.com/food/beverages/pepsi-name-origin",
+      "accessed": "2026-12-14"
+    }
+  ]
+}
