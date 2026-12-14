@@ -88,7 +88,7 @@ From Rich's 700-keyword export (Semrush-style volumes and difficulty), checked a
 - **Ideas:** `tng-ideas-2026-12-07` in HQ, waiting for Rich (chicken/hen, pet fish, bowling team, golf society, rugby/Six Nations fantasy team).
 
 ### 14 Dec: Library and name lists (Rich's request)
-- **Naming Library:** how-business-names-work (modern), how-brand-names-work (construction) and stage-names (modern). This is Library phase 4. The Wii example was cut from the brand page because of its British English double meaning. Stage Names mentions J.K. Rowling twice (initials, hiding gender): Rich to say keep or cut.
+- **Naming Library:** how-business-names-work (modern), how-brand-names-work (construction) and stage-names (modern). This is Library phase 4. The Wii example was cut from the brand page because of its British English double meaning. Stage Names mentions J.K. Rowling twice (initials, hiding gender), kept at Rich's word (14 Dec).
 - **Name lists:** names-that-mean-water, names-that-mean-flower, horse-names, hamster-names, plus four historical lists: roman-names, ancient-greek-names (checked against the Lexicon of Greek Personal Names), medieval-names and tudor-names. The water page uses the moon motif because there's no water drawing. The pony generator isn't linked from the horse list, because it's My Little Pony-style.
 - **Fonts:** the self-hosted fonts have no Greek subset, so Greek letters fall back to a system font. It looks fine at 390px.
 - **To check:** medieval-english-names cites McClure's Nomina 28 PDF as "Nicknames and petnames…". The medieval-lists research says that PDF is "The Kinship of Jack: II" (2005). Check it and fix the citation.
