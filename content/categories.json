@@ -2802,7 +2802,9 @@
       "interior_design_business",
       "moving_company",
       "pest_control_business",
-      "snow_removal_business"
+      "snow_removal_business",
+      "junk_removal_business",
+      "fence_company"
     ],
     "startHeading": "Try these name generators",
     "startIntro": "Use these tools to name a cleaning, building, garden, plumbing, electrical, roofing or painting business.",
@@ -2984,6 +2986,7 @@
       "dog_walking",
       "home_care",
       "pet_sitting",
+      "dog_training_business",
       "daycare",
       "nonprofit",
       "therapy_practice",
