@@ -33,7 +33,8 @@
       "psn_name",
       "roblox_username",
       "tiktok_username",
-      "instagram_username"
+      "instagram_username",
+      "email"
     ],
     "eyebrow": "Names for online projects",
     "approach": {
@@ -682,6 +683,7 @@
       "fantasy_country",
       "clan",
       "guild",
+      "adventuring_party",
       "sword",
       "axe",
       "hammer",
@@ -1087,6 +1089,7 @@
       "guinea_pig",
       "rabbit",
       "bird",
+      "chicken",
       "reptile"
     ],
     "eyebrow": "Pets, farm animals and dinosaurs",
@@ -3280,6 +3283,7 @@
       "perfume_brand",
       "pottery_business",
       "etsy_shop",
+      "shopify_store",
       "gift_shop",
       "sewing_business",
       "vintage_shop"
