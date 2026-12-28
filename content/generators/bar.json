@@ -4,6 +4,7 @@
   "icon": "🍸",
   "category": "biz_food",
   "published": "2026-11-07",
+  "updated": "2026-12-28",
   "description": "Bar name ideas for a pub, cocktail bar, wine bar or speakeasy, in eight styles from catchy to classy. Check any name is free.",
   "seoTitle": "Bar Name Generator: Bar and Pub Business Name Ideas",
   "seoKeywords": "bar name generator, bar names, bar name ideas, bar business names, bar business name ideas, bar business name generator, pub name generator, pub names, pub name ideas, cocktail bar names, cocktail bar name ideas, cocktail bar name generator, cocktail lounge names, wine bar names, wine bar name ideas, wine bar name generator, classy bar names, catchy bar names, funny bar names, unique bar names, cool bar names, speakeasy names, speakeasy bar names, bar brand names",
@@ -277,7 +278,31 @@
         "Pints & Puzzles",
         "Quiz & Fizz",
         "The Cork & Quiz",
-        "Gin & Games"
+        "Gin & Games",
+        "Ale Be There",
+        "Hop to It",
+        "Pint Sized",
+        "Stout of Office",
+        "Tonic Youth",
+        "Shaken Not Bothered",
+        "Gin Tonight",
+        "Rum Away With Me",
+        "Cork Talk",
+        "Tap Happy",
+        "Ale and Hearty",
+        "Cask Away",
+        "Tipple Top",
+        "Gin Genie",
+        "Rum Do",
+        "Ale Fresco",
+        "Hoppy Hour",
+        "Mulled Over",
+        "The Sippery Slope",
+        "Let It Pour",
+        "High Spirits",
+        "Neat Freaks",
+        "Cheers to That",
+        "Tipple Tales"
       ]
     },
     "luxury": {
@@ -589,7 +614,15 @@
         "Laundry Room",
         "Bottle Cellar",
         "Speakeasy Upstairs",
-        "Red Telephone"
+        "Red Telephone",
+        "Coat Cupboard",
+        "Hidden Stair",
+        "Lamp Room",
+        "Pantry Door",
+        "Boot Room",
+        "Ticket Office",
+        "Linen Cupboard",
+        "Ironmonger's"
       ],
       "drink": [
         "Sidecar",
@@ -771,7 +804,19 @@
         "Cork & Board",
         "The Vine Rooms",
         "Small Plates & Wine",
-        "The Bottle Shop & Bar"
+        "The Bottle Shop & Bar",
+        "Pour & Taste",
+        "The Bottle Shelf",
+        "Wine O'Clock",
+        "In Vino",
+        "The Grape Room",
+        "Second Glass",
+        "The Wine Snug",
+        "Red, White & Rosé",
+        "Half Bottle",
+        "By the Bottle",
+        "Sip & Savour",
+        "The Uncorked Room"
       ]
     },
     "modern": {
@@ -839,7 +884,17 @@
         "Side Bar",
         "Back Bar",
         "Top Bar",
-        "Pour Room"
+        "Pour Room",
+        "Pith",
+        "Nectar",
+        "Sundry",
+        "Kindred",
+        "Haze",
+        "Dram",
+        "Lowlight",
+        "Last Light",
+        "Fizzhouse",
+        "Low Hum"
       ],
       "left": [
         "Lime",
