@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*[Gg]mail.*__(send_message|send_draft|reply|forward)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat <<'JSON'\n{\"hookSpecificOutput\": {\"hookEventName\": \"PreToolUse\", \"permissionDecision\": \"deny\", \"permissionDecisionReason\": \"Blocked by the site owner's rule: agents never send email from here, because the Gmail connection can't choose the From address. Save a reply draft with create_draft (replyToMessageId) instead, then tell the owner to switch From to the site address the email was sent to and send it themselves. Don't look for another way to send.\"}}\nJSON",
+            "timeout": 10,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ]
+  }
+}
